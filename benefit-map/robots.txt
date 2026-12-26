@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://2827633-coder.github.io/Pickle83/benefit-map/sitemap.xml

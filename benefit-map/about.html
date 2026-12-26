@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>출처와 한계 · 2027 혜택·지원금 지도</title>
+<meta name="description" content="2027 혜택·지원금 지도의 데이터 출처, 기준일, 상태 표시, 계산기 가정과 한계를 안내합니다.">
+<link rel="canonical" href="https://2827633-coder.github.io/Pickle83/benefit-map/about.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F172A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="2027 혜택·지원금 지도">
+<meta property="og:title" content="출처와 한계 · 2027 혜택·지원금 지도">
+<meta property="og:description" content="2027 혜택·지원금 지도의 데이터 출처, 기준일, 상태 표시, 계산기 가정과 한계를 안내합니다.">
+<meta property="og:url" content="https://2827633-coder.github.io/Pickle83/benefit-map/about.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2310B981'/%3E%3Ctext x='32' y='45' font-size='36' font-weight='800' text-anchor='middle' fill='%230F172A'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"AboutPage","name":"출처와 한계 — 2027 혜택·지원금 지도","url":"https://2827633-coder.github.io/Pickle83/benefit-map/about.html","isPartOf":{"@type":"WebSite","name":"2027 혜택·지원금 지도","url":"https://2827633-coder.github.io/Pickle83/benefit-map/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://2827633-coder.github.io/Pickle83/benefit-map/"},{"@type":"ListItem","position":2,"name":"출처와 한계","item":"https://2827633-coder.github.io/Pickle83/benefit-map/about.html"}]}]}</script></head>
+<body class="about-page">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">₩</span>
+      <span class="brand-txt"><strong>2027 혜택지도</strong><small>정부·지자체 혜택 한눈에</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="index.html">홈</a>
+      <a href="calendar.html">전체·달력</a>
+      <a href="index.html#calc">내 혜택 계산기</a>
+      <a href="about.html" class="on">출처·한도</a>
+    </nav>
+    <form class="search" role="search" action="calendar.html" method="get">
+      <label class="sr-only" for="q-top">혜택 검색</label>
+      <input id="q-top" name="q" type="search" placeholder="혜택 검색 (온누리, 월세…)" autocomplete="off">
+      <button type="submit" aria-label="검색"><span>검색</span></button>
+    </form>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <nav class="crumbs" aria-label="현재 위치">
+<a href="index.html">홈</a><span class="sep">›</span><span aria-current="page">출처와 한계</span>  </nav>
+<header class="page-head center">
+  <h1>출처와 한계</h1>
+  <p class="lead">이 사이트는 2026년 12월 26일까지 공식 기관 발표·보도자료·법령으로 확인된 2027년 혜택만 모아 정리한 참고 도구입니다. 지어낸 금액이나 조건은 넣지 않았습니다.</p>
+</header>
+
+<section class="block about-grid">
+  <div class="panel">
+    <h2>이렇게 만들었어요</h2>
+    <ul class="plain">
+      <li><strong>출처</strong> — 중소벤처기업부·보건복지부·국토교통부·고용노동부·문화체육관광부·행정안전부·부산광역시 등의 보도자료·공고, 국가법령정보센터(법률 원문), 주요 언론 보도를 대조했습니다.</li>
+      <li><strong>기준일</strong> — 2026-12-26. 모든 혜택 카드에 마지막 확인일을 표시합니다.</li>
+      <li><strong>미공고 항목</strong> — 2027년 일정·금액이 아직 발표되지 않은 항목은 '예정·공고 전'으로 표시하고, 계산기 총액에서 제외합니다.</li>
+      <li><strong>예산안 단계</strong> — '예산 반영'은 예산안·예산 확정 단계로, 시행령·공고에 따라 달라질 수 있음을 뜻합니다.</li>
+      <li><strong>자동 갱신</strong> — 데이터 파일(data/benefits.json)을 고치고 빌드 스크립트를 다시 돌리면 모든 페이지가 한 번에 갱신되는 정적 사이트입니다.</li>
+    </ul>
+  </div>
+  <div class="panel">
+    <h2>상태 표시 읽는 법</h2>
+    <dl class="kv status-legend">
+      <dt><span class="badge badge-confirmed">확정</span></dt><dd>법령·공고·부처 발표로 확정된 내용</dd>
+      <dt><span class="badge badge-budget">예산 반영</span></dt><dd>예산은 잡혔지만 시행 공고·운영계획 확인이 필요한 내용</dd>
+      <dt><span class="badge badge-planned">예정·공고 전</span></dt><dd>방향과 규모는 발표됐지만 세부 일정·금액이 공고 전인 내용</dd>
+      <dt><span class="badge badge-deadline">마감 임박</span></dt><dd>신청·사용 마감일이 가까운 내용 (D-day 자동 계산)</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="block">
+  <div class="panel">
+    <h2>10초 계산기는 이렇게 계산해요</h2>
+    <ol class="plain">
+      <li>고른 <strong>지역</strong>(전국 공통 + 해당 지역 전용)과 <strong>나이</strong>(청년 19~34세, 만 65세 이상 자동 반영), <strong>대상 체크</strong>가 혜택의 대상 조건과 하나라도 맞으면 결과에 넣습니다.</li>
+      <li>금액은 혜택별 <strong>연간 최대 절약액 추정치</strong>입니다. 예를 들어 온누리상품권은 월 100만 원을 전통시장에서 쓰는 경우(10%), 월세 세액공제는 한도 1,400만 원 × 17%처럼 공개된 요건으로 계산했습니다.</li>
+      <li>금액이 사람마다 달라 공개 금액이 없는 항목(보험료·연금 소득공제, 여행 숙박할인권, 생계급여 등)과 2027년 미공고 항목은 계산 총액에서 뺐습니다.</li>
+      <li>소득·재산·가구 상황(부양가족, 실제 월세, 차량 배기량)은 반영하지 않으므로 결과는 <strong>참고용 최대치</strong>입니다. 중복 수급이 제한되는 혜택은 공고에서 확인하세요.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="block">
+  <div class="panel">
+    <h2>한계와 주의</h2>
+    <ul class="plain">
+      <li>이 사이트는 정부·지자체·공공기관과 무관한 개인 운영 참고 도구이며, 특정 기관·상품의 추천·광고·알선이 아닙니다.</li>
+      <li>제도는 예산 집행 상황, 법령 개정, 지자체 공고에 따라 예고 없이 바뀔 수 있습니다. 신청·결제 전에 반드시 공식 페이지의 최신 조건을 확인하세요.</li>
+      <li>일부 항목은 국회 통과·공포 전이거나 시행령을 기다리는 단계입니다. 해당 카드의 '상태' 문구를 꼭 확인하세요.</li>
+      <li>개인정보를 수집하지 않습니다. 계산기 입력값은 브라우저 안에서만 계산되고 서버로 전송·저장되지 않습니다.</li>
+      <li>금액은 2026년 12월 26일 기준 확인 자료로 계산한 추정치이며, 실제 지급액·공제액과 다를 수 있습니다.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block">
+  <div class="panel">
+    <h2>업데이트 기록</h2>
+    <ul class="plain">
+      <li><strong>2026-12-26 · v1.0</strong> — 2027년 혜택 31개 첫 공개. 10초 계산기, D-day 스트립, 월별 달력, 상세 페이지 31개.</li>
+    </ul>
+    <p class="tiny">새 혜택·일정 변경은 공식 발표가 확인되는 대로 데이터 파일에 반영해 다시 빌드합니다.</p>
+  </div>
+</section>
+</main>
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <a class="sib" href="https://2827633-coder.github.io/Pickle83/" target="_blank" rel="noopener">
+      <span class="sib-k">함께 보면 좋은 도구</span>
+      <strong>비급여 진료비 지도 →</strong>
+      <span class="sib-d">75,877곳 실제 신고 데이터로 내 병원비가 적정가인지 3초 만에 확인해 보세요.</span>
+    </a>
+    <div class="ftr-top">
+      <div class="ftr-brand"><span class="brand-mark" aria-hidden="true">₩</span><strong>2027 혜택·지원금 지도</strong></div>
+      <nav class="ftr-links" aria-label="바닥글 메뉴">
+        <a href="index.html">홈</a>
+        <a href="calendar.html">전체·달력</a>
+        <a href="index.html#calc">내 혜택 계산기</a>
+        <a href="about.html">출처와 한계</a>
+      </nav>
+    </div>
+    <p><strong>기준일</strong> 2026-12-26 · 공식 기관 발표·보도자료·법령으로 확인된 내용만 정리했습니다. 제도는 예산·법령·공고에 따라 바뀔 수 있으니 신청 전 공식 페이지에서 최종 조건을 확인하세요.</p>
+    <p class="ftr-note">이 사이트는 정부·지자체·공공기관과 무관한 개인 운영 참고 도구입니다. 제도는 예산·법령·공고에 따라 바뀔 수 있으니 신청 전 공식 페이지에서 최종 조건을 확인하세요.</p>
+    <p>이 사이트는 특정 상품·서비스의 추천·광고·알선이 아니며, 개인정보를 수집하지 않습니다.</p>
+  </div>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
