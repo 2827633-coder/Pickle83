@@ -1,21 +1,22 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-root="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>비급여 진료비 지도 — 2026년 전국 의료기관 비급여 진료비용 통계 — 병원 규모·지역별 비교</title>
-<meta name="description" content="건강보험심사평가원이 공개한 2026년 비급여 진료비용 및 제증명수수료 통계(753개 항목)를 병원 규모별·지역별로 비교합니다. 각 항목의 최저·최고·평균·중간금액과 내가 낸 비용 비교 계산기를 제공합니다.">
+<title>비급여 진료비 지도 — 내가 낸 병원비 적정가 확인 | 2026년 전국 의료기관 비급여 진료비용 통계 — 병원 규모·지역별 비교</title>
+<meta name="description" content="내가 낸 비급여 진료비, 적정가일까? 건강보험심사평가원이 공개한 2026년 비급여 진료비용 통계(753개 항목·75,877곳 의료기관)로 3초 만에 확인하세요. 도수치료·상급병실·MRI·임플란트·추나요법 등의 최저·중간·최고 금액과 지역·병원 규모별 비교를 제공합니다.">
 <link rel="canonical" href="https://2827633-coder.github.io/Pickle83/">
 <meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F172A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="비급여 진료비 지도">
-<meta property="og:title" content="비급여 진료비 지도 — 2026년 전국 의료기관 비급여 진료비용 통계 — 병원 규모·지역별 비교">
-<meta property="og:description" content="건강보험심사평가원이 공개한 2026년 비급여 진료비용 및 제증명수수료 통계(753개 항목)를 병원 규모별·지역별로 비교합니다. 각 항목의 최저·최고·평균·중간금액과 내가 낸 비용 비교 계산기를 제공합니다.">
+<meta property="og:title" content="비급여 진료비 지도 — 내가 낸 병원비 적정가 확인 | 2026년 전국 의료기관 비급여 진료비용 통계 — 병원 규모·지역별 비교">
+<meta property="og:description" content="내가 낸 비급여 진료비, 적정가일까? 건강보험심사평가원이 공개한 2026년 비급여 진료비용 통계(753개 항목·75,877곳 의료기관)로 3초 만에 확인하세요. 도수치료·상급병실·MRI·임플란트·추나요법 등의 최저·중간·최고 금액과 지역·병원 규모별 비교를 제공합니다.">
 <meta property="og:url" content="https://2827633-coder.github.io/Pickle83/">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='44' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "비급여 진료비 지도", "url": "https://2827633-coder.github.io/Pickle83/", "description": "건강보험심사평가원이 공개한 2026년 비급여 진료비용 및 제증명수수료 통계(753개 항목)를 병원 규모별·지역별로 비교합니다. 각 항목의 최저·최고·평균·중간금액과 내가 낸 비용 비교 계산기를 제공합니다.", "inLanguage": "ko-KR", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://2827633-coder.github.io/Pickle83/items/?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script></head>
 <body class="">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -23,205 +24,498 @@
   <div class="wrap hdr-in">
     <a class="brand" href="index.html">
       <span class="brand-mark" aria-hidden="true">₩</span>
-      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계 기준</small></span>
+      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계</small></span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="items/index.html">전체 항목</a>
       <a href="calculator.html">계산기</a>
       <a href="about.html">출처·한계</a>
     </nav>
+    <form class="search" role="search" action="items/index.html" method="get">
+      <label class="sr-only" for="q">비급여 항목 검색</label>
+      <input id="q" name="q" type="search" placeholder="항목 검색 (도수치료, MRI…)" autocomplete="off">
+      <button type="submit" aria-label="검색"><span>검색</span></button>
+    </form>
   </div>
-  <form class="wrap search" role="search" action="items/index.html" method="get">
-    <label class="sr-only" for="q">비급여 항목 검색</label>
-    <input id="q" name="q" type="search" placeholder="항목명·병명 검색 (예: 도수치료, MRI, 대상포진)" autocomplete="off">
-    <button type="submit">검색</button>
-  </form>
 </header>
 <main id="main" class="wrap">
 <section class="hero">
-  <h1>비급여 진료비 지도<span class="h1-sub">2026년 전국 의료기관 비급여 진료비용 통계 — 병원 규모·지역별 비교</span></h1>
-  <p class="lead">건강보험심사평가원이 공개한 2026년 비급여 진료비용 및 제증명수수료 통계(753개 항목)를 병원 규모별·지역별로 비교합니다. 각 항목의 최저·최고·평균·중간금액과 내가 낸 비용 비교 계산기를 제공합니다.</p>
-  <ul class="stats-row" aria-label="핵심 숫자">
-    <li><strong>753</strong><span>공개 항목</span></li>
-    <li><strong>10</strong><span>의료기관 규모</span></li>
-    <li><strong>17</strong><span>시·도</span></li>
-    <li><strong>75,877</strong><span>통계 대상 기관</span></li>
-  </ul>
-  <div class="cta-row">
-    <a class="btn primary" href="calculator.html">내 진료비 비교 계산기</a>
-    <a class="btn" href="items/index.html">전체 753개 항목 찾기</a>
+  <div class="hero-copy">
+    <p class="eyebrow">2026 비급여 진료비 공개 통계 · 75,877개 의료기관</p>
+    <h1>내가 낸 병원비,<br><span class="hl">적정가</span>일까?</h1>
+    <p class="hero-sub">심평원에 신고된 <b>75,877곳</b> 의료기관의 실제 비급여 가격을 <b>753개</b> 항목·<b>17개</b> 시·도로 비교해 보세요.</p>
+    <ul class="hero-stats" aria-label="핵심 숫자">
+      <li><b>753</b><span>공개 항목</span></li>
+      <li><b>75,877</b><span>의료기관</span></li>
+      <li><b>17</b><span>시·도</span></li>
+      <li><b>10</b><span>병원 규모</span></li>
+    </ul>
+  </div>
+
+  <div class="widget" id="checker">
+    <div class="widget-head"><strong>3초 진료비 판정기</strong><span>항목 고르고 → 금액 입력</span></div>
+    <div class="chips" role="group" aria-label="자주 찾는 시술">
+      <a class="chip-btn" href="item/mx1220000.html" data-code="MX1220000" data-entity="의원">도수치료</a>
+      <a class="chip-btn" href="item/abz010001.html" data-code="ABZ010001" data-entity="의원">상급병실 1인실</a>
+      <a class="chip-btn" href="item/he1350001.html" data-code="HE1350001" data-entity="의원">MRI</a>
+      <a class="chip-btn" href="item/ub0010012.html" data-code="UB0010012" data-entity="치과의원">임플란트</a>
+      <a class="chip-btn" href="item/407100000.html" data-code="407100000" data-entity="한의원">추나요법</a>
+      <a class="chip-btn" href="item/sz0840000.html" data-code="SZ0840000" data-entity="의원">체외충격파</a>
+      <a class="chip-btn" href="item/2z9610001.html" data-code="2Z9610001" data-entity="의원">라식</a>
+      <a class="chip-btn" href="item/3z5200303.html" data-code="3Z5200303" data-entity="의원">대상포진</a>
+    </div>
+    <div class="wfield">
+      <label for="checkFilter">진료 항목 <span class="hint">검색하거나 목록에서 선택</span></label>
+      <div class="combo">
+        <input id="checkFilter" type="search" placeholder="검색 (예: 도수치료, MRI)" autocomplete="off" aria-label="진료 항목 검색">
+        <select id="checkItem" aria-label="진료 항목"></select>
+      </div>
+    </div>
+    <div class="wrow">
+      <div class="wfield">
+        <label for="checkAmount">내가 낸 금액 (원)</label>
+        <input id="checkAmount" type="number" inputmode="numeric" min="0" step="1000" placeholder="예: 150000">
+      </div>
+      <div class="wfield">
+        <label for="checkType">병원 규모 기준</label>
+        <select id="checkType" aria-label="병원 규모 기준"></select>
+      </div>
+    </div>
+    <button type="button" id="checkGo" class="btn block">내 진료비는 적정할까?</button>
+    <div id="checkResult" aria-live="polite"></div>
+    <p class="widget-sub">공개된 최저~최고 범위와 중간금액을 기준으로 한 참고 판정입니다.</p>
   </div>
 </section>
 
-<section class="block">
-  <div class="block-head"><h2>많이 찾는 비급여</h2><a class="more" href="items/index.html">전체 항목 →</a></div>
-  <div class="grid cards-4">
-    <a class="card item-card" href="item/mx1220000.html">
+<section class="block" id="gap">
+  <div class="block-head">
+    <div>
+      <span class="kicker">같은 시술, 다른 가격</span>
+      <h2>같은 시술인데 병원마다 <em>몇 배</em> 차이?</h2>
+    </div>
+    <a class="more" href="items/index.html">전체 753개 항목 →</a>
+  </div>
+  <div class="gap-grid">
+    <a class="gap-card" href="item/mx1220000.html">
+      <div class="gap-top">
+        <span class="gap-topic">허리·관절</span>
+<span class="gap-badge">최대 600배 차이</span>      </div>
+      <h3>도수치료</h3>
+      <p class="gap-sub">병원 기준 · 중간 <b>100,000원</b></p>
+      <div class="range" aria-hidden="true">
+        <span class="range-bar" style="left:0%;width:100%"></span>
+        <span class="range-med" style="left:16.5%"></span>
+      </div>
+      <div class="gap-ends"><span>최저 1,000원</span><span>최고 600,000원</span></div>
+    </a>
+    <a class="gap-card" href="item/abz010001.html">
+      <div class="gap-top">
+        <span class="gap-topic">입원·병실</span>
+<span class="gap-badge">최대 120배 차이</span>      </div>
+      <h3>상급병실 1인실</h3>
+      <p class="gap-sub">의원 기준 · 중간 <b>120,000원</b></p>
+      <div class="range" aria-hidden="true">
+        <span class="range-bar" style="left:0%;width:100%"></span>
+        <span class="range-med" style="left:9.2%"></span>
+      </div>
+      <div class="gap-ends"><span>최저 10,000원</span><span>최고 1,200,000원</span></div>
+    </a>
+    <a class="gap-card" href="item/he1350001.html">
+      <div class="gap-top">
+        <span class="gap-topic">영상검사</span>
+<span class="gap-badge">최대 9.7배 차이</span>      </div>
+      <h3>MRI 기본검사</h3>
+      <p class="gap-sub">의원 기준 · 중간 <b>350,000원</b></p>
+      <div class="range" aria-hidden="true">
+        <span class="range-bar" style="left:0%;width:100%"></span>
+        <span class="range-med" style="left:45.9%"></span>
+      </div>
+      <div class="gap-ends"><span>최저 70,000원</span><span>최고 680,000원</span></div>
+    </a>
+    <a class="gap-card" href="item/2z9610001.html">
+      <div class="gap-top">
+        <span class="gap-topic">시력교정</span>
+<span class="gap-badge">최대 11.2배 차이</span>      </div>
+      <h3>라식</h3>
+      <p class="gap-sub">의원 기준 · 중간 <b>2,495,000원</b></p>
+      <div class="range" aria-hidden="true">
+        <span class="range-bar" style="left:0%;width:100%"></span>
+        <span class="range-med" style="left:25.7%"></span>
+      </div>
+      <div class="gap-ends"><span>최저 690,000원</span><span>최고 7,700,000원</span></div>
+    </a>
+    <a class="gap-card" href="item/ub0010012.html">
+      <div class="gap-top">
+        <span class="gap-topic">치과</span>
+<span class="gap-badge">최대 12.7배 차이</span>      </div>
+      <h3>치과 임플란트</h3>
+      <p class="gap-sub">치과의원 기준 · 중간 <b>1,100,000원</b></p>
+      <div class="range" aria-hidden="true">
+        <span class="range-bar" style="left:0%;width:100%"></span>
+        <span class="range-med" style="left:19.9%"></span>
+      </div>
+      <div class="gap-ends"><span>최저 330,000원</span><span>최고 4,200,000원</span></div>
+    </a>
+    <a class="gap-card" href="item/407200000.html">
+      <div class="gap-top">
+        <span class="gap-topic">한방</span>
+<span class="gap-badge">최대 50배 차이</span>      </div>
+      <h3>복잡추나</h3>
+      <p class="gap-sub">한의원 기준 · 중간 <b>40,000원</b></p>
+      <div class="range" aria-hidden="true">
+        <span class="range-bar" style="left:0%;width:100%"></span>
+        <span class="range-med" style="left:6.1%"></span>
+      </div>
+      <div class="gap-ends"><span>최저 10,000원</span><span>최고 500,000원</span></div>
+    </a>
+    <a class="gap-card" href="item/eb4210000.html">
+      <div class="gap-top">
+        <span class="gap-topic">초음파</span>
+<span class="gap-badge">최대 30배 차이</span>      </div>
+      <h3>유방 초음파</h3>
+      <p class="gap-sub">의원 기준 · 중간 <b>80,000원</b></p>
+      <div class="range" aria-hidden="true">
+        <span class="range-bar" style="left:0%;width:100%"></span>
+        <span class="range-med" style="left:24.1%"></span>
+      </div>
+      <div class="gap-ends"><span>최저 10,000원</span><span>최고 300,000원</span></div>
+    </a>
+    <a class="gap-card" href="item/sz0840000.html">
+      <div class="gap-top">
+        <span class="gap-topic">근골격</span>
+<span class="gap-badge">최대 9,000배 차이</span>      </div>
+      <h3>체외충격파</h3>
+      <p class="gap-sub">의원 기준 · 중간 <b>75,000원</b></p>
+      <div class="range" aria-hidden="true">
+        <span class="range-bar" style="left:0%;width:100%"></span>
+        <span class="range-med" style="left:8.3%"></span>
+      </div>
+      <div class="gap-ends"><span>최저 100원</span><span>최고 900,000원</span></div>
+    </a>
+  </div>
+  <p class="tiny">의료기관이 신고한 최저·최고 금액 기준이며, 구분(의원·병원·치과의원·한의원)은 카드에 표시했습니다. 흰 선은 중간금액의 위치입니다. 심평원이 공개한 통계값을 그대로 쓴 참고 자료이고, 특정 병원의 가격을 알려주는 정보가 아닙니다.</p>
+</section>
+
+<section class="block" id="quick">
+  <div class="block-head">
+    <div>
+      <span class="kicker">상황별 바로가기</span>
+      <h2>어디 아파서 찾고 있나요?</h2>
+    </div>
+    <a class="more" href="items/index.html">전체 항목 →</a>
+  </div>
+  <div class="qgrid">
+    <a class="qcard" href="category/이학요법료.html">
+      <span class="q-emoji" aria-hidden="true">🦴</span>
+      <h3>허리·관절 도수치료</h3>
+      <p class="q-hook">의원 중간 <b>100,000원</b><br>최저 0원 ~ 최고 500,000원</p>
+      <span class="q-more">이학요법료 11개 항목 →</span>
+    </a>
+    <a class="qcard" href="category/한방-시술-및-처치료.html">
+      <span class="q-emoji" aria-hidden="true">🧘</span>
+      <h3>추나요법·한방 시술</h3>
+      <p class="q-hook">한의원 중간 <b>25,000원</b><br>최저 0원 ~ 최고 200,000원</p>
+      <span class="q-more">한방 시술 및 처치료 10개 항목 →</span>
+    </a>
+    <a class="qcard" href="category/상급병실료.html">
+      <span class="q-emoji" aria-hidden="true">🛏️</span>
+      <h3>입원 1인실·병실료</h3>
+      <p class="q-hook">의원 중간 <b>120,000원</b><br>최저 10,000원 ~ 최고 1,200,000원</p>
+      <span class="q-more">상급병실료 5개 항목 →</span>
+    </a>
+    <a class="qcard" href="category/제증명수수료.html">
+      <span class="q-emoji" aria-hidden="true">🧾</span>
+      <h3>진단서·제증명 수수료</h3>
+      <p class="q-hook">의원 중간 <b>20,000원</b><br>최저 0원 ~ 최고 200,000원</p>
+      <span class="q-more">제증명수수료 31개 항목 →</span>
+    </a>
+    <a class="qcard" href="category/치과의-보철료.html">
+      <span class="q-emoji" aria-hidden="true">🦷</span>
+      <h3>임플란트·크라운</h3>
+      <p class="q-hook">치과의원 중간 <b>1,100,000원</b><br>최저 330,000원 ~ 최고 4,200,000원</p>
+      <span class="q-more">치과의 보철료 14개 항목 →</span>
+    </a>
+    <a class="qcard" href="category/자기공명영상진단료mri-기본검사.html">
+      <span class="q-emoji" aria-hidden="true">🧲</span>
+      <h3>MRI 검사</h3>
+      <p class="q-hook">의원 중간 <b>350,000원</b><br>최저 70,000원 ~ 최고 680,000원</p>
+      <span class="q-more">자기공명영상진단료(MRI-기본검사) 53개 항목 →</span>
+    </a>
+    <a class="qcard" href="category/초음파-검사료진단초음파.html">
+      <span class="q-emoji" aria-hidden="true">📡</span>
+      <h3>초음파 검사</h3>
+      <p class="q-hook">의원 중간 <b>80,000원</b><br>최저 10,000원 ~ 최고 300,000원</p>
+      <span class="q-more">초음파 검사료(진단초음파) 62개 항목 →</span>
+    </a>
+    <a class="qcard" href="category/예방접종료.html">
+      <span class="q-emoji" aria-hidden="true">💉</span>
+      <h3>예방접종(대상포진·독감)</h3>
+      <p class="q-hook">의원 중간 <b>250,000원</b><br>최저 100,000원 ~ 최고 420,000원</p>
+      <span class="q-more">예방접종료 65개 항목 →</span>
+    </a>
+  </div>
+</section>
+
+<section class="block" id="regions">
+  <div class="block-head">
+    <div>
+      <span class="kicker">17개 시·도</span>
+      <h2>우리 지역은 비쌀까?</h2>
+    </div>
+    <a class="more" href="items/index.html">전체 항목 →</a>
+  </div>
+  <div class="map-wrap">
+    <div class="map" id="map" role="group" aria-label="시·도별 의료기관 수 타일 지도">
+      <a class="tile h4 t-seoul" href="region/seoul.html" data-region="서울" data-total="19588" data-disclosed="712">
+        <strong>서울</strong><span>19,588곳</span>
+      </a>
+      <a class="tile h3 t-busan" href="region/busan.html" data-region="부산" data-total="5580" data-disclosed="660">
+        <strong>부산</strong><span>5,580곳</span>
+      </a>
+      <a class="tile h3 t-incheon" href="region/incheon.html" data-region="인천" data-total="3819" data-disclosed="653">
+        <strong>인천</strong><span>3,819곳</span>
+      </a>
+      <a class="tile h3 t-daegu" href="region/daegu.html" data-region="대구" data-total="4173" data-disclosed="642">
+        <strong>대구</strong><span>4,173곳</span>
+      </a>
+      <a class="tile h2 t-gwangju" href="region/gwangju.html" data-region="광주" data-total="2309" data-disclosed="612">
+        <strong>광주</strong><span>2,309곳</span>
+      </a>
+      <a class="tile h2 t-daejeon" href="region/daejeon.html" data-region="대전" data-total="2351" data-disclosed="628">
+        <strong>대전</strong><span>2,351곳</span>
+      </a>
+      <a class="tile h1 t-ulsan" href="region/ulsan.html" data-region="울산" data-total="1411" data-disclosed="585">
+        <strong>울산</strong><span>1,411곳</span>
+      </a>
+      <a class="tile h4 t-gyeonggi" href="region/gyeonggi.html" data-region="경기" data-total="17740" data-disclosed="702">
+        <strong>경기</strong><span>17,740곳</span>
+      </a>
+      <a class="tile h1 t-gangwon" href="region/gangwon.html" data-region="강원" data-total="1742" data-disclosed="579">
+        <strong>강원</strong><span>1,742곳</span>
+      </a>
+      <a class="tile h1 t-chungbuk" href="region/chungbuk.html" data-region="충북" data-total="1938" data-disclosed="567">
+        <strong>충북</strong><span>1,938곳</span>
+      </a>
+      <a class="tile h2 t-chungnam" href="region/chungnam.html" data-region="충남" data-total="2480" data-disclosed="606">
+        <strong>충남</strong><span>2,480곳</span>
+      </a>
+      <a class="tile h2 t-jeonbuk" href="region/jeonbuk.html" data-region="전북" data-total="2528" data-disclosed="607">
+        <strong>전북</strong><span>2,528곳</span>
+      </a>
+      <a class="tile h2 t-jeonnam" href="region/jeonnam.html" data-region="전남" data-total="2058" data-disclosed="576">
+        <strong>전남</strong><span>2,058곳</span>
+      </a>
+      <a class="tile h2 t-gyeongbuk" href="region/gyeongbuk.html" data-region="경북" data-total="2879" data-disclosed="577">
+        <strong>경북</strong><span>2,879곳</span>
+      </a>
+      <a class="tile h3 t-gyeongnam" href="region/gyeongnam.html" data-region="경남" data-total="3844" data-disclosed="643">
+        <strong>경남</strong><span>3,844곳</span>
+      </a>
+      <a class="tile h1 t-jeju" href="region/jeju.html" data-region="제주" data-total="986" data-disclosed="475">
+        <strong>제주</strong><span>986곳</span>
+      </a>
+      <a class="tile h1 t-sejong" href="region/sejong.html" data-region="세종" data-total="451" data-disclosed="492">
+        <strong>세종</strong><span>451곳</span>
+      </a>
+    </div>
+    <aside class="map-info" id="mapInfo" aria-live="polite">
+      <span class="map-info-k">시·도 타일</span>
+      <strong>17개 시·도</strong>
+      <p>타일에 마우스를 올리거나 눌러 보세요. 지역별 의료기관 수와 금액이 공개된 항목 수를 보여 드려요.</p>
+      <span class="map-go">타일을 눌러 지역 통계 보기 →</span>
+    </aside>
+  </div>
+</section>
+
+<section class="block" id="featured">
+  <div class="block-head">
+    <div>
+      <span class="kicker">많이 찾는 비급여</span>
+      <h2>사람들이 가장 많이 찾는 항목</h2>
+    </div>
+    <a class="more" href="items/index.html">전체 항목 →</a>
+  </div>
+  <div class="feat-grid">
+    <a class="feat-card" href="item/mx1220000.html">
       <span class="tag">이학요법료</span>
       <strong>도수치료</strong>
-      <span class="price">
-의원 중간 <b>100,000원</b>      </span>
-<small>요양병원 50,000원 ~ 한방병원 140,000원</small>    </a>
-    <a class="card item-card" href="item/abz010001.html">
+      <span class="price">의원 중간 <b>100,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:20.0%"></span></div>
+      <small>최저 0원 ~ 최고 500,000원</small>
+    </a>
+    <a class="feat-card" href="item/abz010001.html">
       <span class="tag">상급병실료</span>
       <strong>1인실</strong>
-      <span class="price">
-의원 중간 <b>120,000원</b>      </span>
-<small>요양병원 90,000원 ~ 상급종합병원 377,470원</small>    </a>
-    <a class="card item-card" href="item/he1350001.html">
+      <span class="price">의원 중간 <b>120,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:9.2%"></span></div>
+      <small>최저 10,000원 ~ 최고 1,200,000원</small>
+    </a>
+    <a class="feat-card" href="item/he1350001.html">
       <span class="tag">자기공명영상진단료(MRI-기본검사)</span>
       <strong>혈관-뇌혈관 · 일반</strong>
-      <span class="price">
-의원 중간 <b>350,000원</b>      </span>
-<small>한방병원 300,000원 ~ 상급종합병원 725,000원</small>    </a>
-    <a class="card item-card" href="item/eb4210000.html">
+      <span class="price">의원 중간 <b>350,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:45.9%"></span></div>
+      <small>최저 70,000원 ~ 최고 680,000원</small>
+    </a>
+    <a class="feat-card" href="item/eb4210000.html">
       <span class="tag">초음파 검사료(진단초음파)</span>
       <strong>흉부-유방·액와부 초음파 · 일반</strong>
-      <span class="price">
-의원 중간 <b>80,000원</b>      </span>
-<small>요양병원 70,000원 ~ 상급종합병원 221,000원</small>    </a>
-    <a class="card item-card" href="item/eb4140000.html">
+      <span class="price">의원 중간 <b>80,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:24.1%"></span></div>
+      <small>최저 10,000원 ~ 최고 300,000원</small>
+    </a>
+    <a class="feat-card" href="item/eb4140000.html">
       <span class="tag">초음파 검사료(진단초음파)</span>
       <strong>두경부-경부 초음파 · 갑상선·부갑상선</strong>
-      <span class="price">
-의원 중간 <b>50,000원</b>      </span>
-<small>요양병원 50,000원 ~ 상급종합병원 185,100원</small>    </a>
-    <a class="card item-card" href="item/3z5200303.html">
+      <span class="price">의원 중간 <b>50,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:9.1%"></span></div>
+      <small>최저 5,000원 ~ 최고 500,000원</small>
+    </a>
+    <a class="feat-card" href="item/3z5200303.html">
       <span class="tag">예방접종료</span>
       <strong>대상포진 · 싱그릭스주</strong>
-      <span class="price">
-의원 중간 <b>250,000원</b>      </span>
-<small>상급종합병원 240,000원 ~ 한방병원 250,000원</small>    </a>
-    <a class="card item-card" href="item/cz3940000.html">
+      <span class="price">의원 중간 <b>250,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:46.9%"></span></div>
+      <small>최저 100,000원 ~ 최고 420,000원</small>
+    </a>
+    <a class="feat-card" href="item/cz3940000.html">
       <span class="tag">검체 검사료</span>
       <strong>인플루엔자 A·B 바이러스항원검사[현장검사]</strong>
-      <span class="price">
-의원 중간 <b>30,000원</b>      </span>
-<small>정신병원 20,000원 ~ 상급종합병원 49,000원</small>    </a>
-    <a class="card item-card" href="item/sz0840000.html">
+      <span class="price">의원 중간 <b>30,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:26.3%"></span></div>
+      <small>최저 5,000원 ~ 최고 100,000원</small>
+    </a>
+    <a class="feat-card" href="item/sz0840000.html">
       <span class="tag">처치 및 수술료(근골)</span>
       <strong>체외충격파치료[근골격계질환]</strong>
-      <span class="price">
-의원 중간 <b>75,000원</b>      </span>
-<small>치과병원 50,500원 ~ 상급종합병원 130,000원</small>    </a>
-    <a class="card item-card" href="item/407100000.html">
+      <span class="price">의원 중간 <b>75,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:8.3%"></span></div>
+      <small>최저 100원 ~ 최고 900,000원</small>
+    </a>
+    <a class="feat-card" href="item/407100000.html">
       <span class="tag">한방 시술 및 처치료</span>
       <strong>추나요법 · 단순추나</strong>
-      <span class="price">
-의원 공개 금액 없음      </span>
-<small>병원 23,000원 ~ 종합병원 32,570원</small>    </a>
-    <a class="card item-card" href="item/2z9610001.html">
+      <span class="price">의원 공개 금액 없음</span>
+      <small>병원 23,000원 ~ 종합병원 32,570원</small>
+    </a>
+    <a class="feat-card" href="item/2z9610001.html">
       <span class="tag">시력교정술료</span>
       <strong>레이저각막절삭성형술(라식)</strong>
-      <span class="price">
-의원 중간 <b>2,495,000원</b>      </span>
-<small>종합병원 1,961,000원 ~ 병원 2,780,000원</small>    </a>
-    <a class="card item-card" href="item/1z9230003.html">
+      <span class="price">의원 중간 <b>2,495,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:25.7%"></span></div>
+      <small>최저 690,000원 ~ 최고 7,700,000원</small>
+    </a>
+    <a class="feat-card" href="item/1z9230003.html">
       <span class="tag">모발이식술료</span>
       <strong>모발이식술 · 1,000모~2,000모 미만</strong>
-      <span class="price">
-의원 중간 <b>4,290,000원</b>      </span>
-<small>병원 3,687,500원 ~ 상급종합병원 5,750,000원</small>    </a>
-    <a class="card item-card" href="item/pdz010000.html">
+      <span class="price">의원 중간 <b>4,290,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:28.4%"></span></div>
+      <small>최저 1,450,000원 ~ 최고 11,440,000원</small>
+    </a>
+    <a class="feat-card" href="item/pdz010000.html">
       <span class="tag">제증명수수료</span>
       <strong>진단서 · 일반</strong>
-      <span class="price">
-의원 중간 <b>20,000원</b>      </span>
-<small>한의원 10,000원 ~ 한방병원 20,000원</small>    </a>
-    <a class="card item-card" href="item/he1010001.html">
+      <span class="price">의원 중간 <b>20,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:10.0%"></span></div>
+      <small>최저 0원 ~ 최고 200,000원</small>
+    </a>
+    <a class="feat-card" href="item/he1010001.html">
       <span class="tag">영상진단 및 방사선 치료료</span>
       <strong>뇌 · 일반</strong>
-      <span class="price">
-의원 중간 <b>400,000원</b>      </span>
-<small>정신병원 308,870원 ~ 치과병원 778,090원</small>    </a>
+      <span class="price">의원 중간 <b>400,000원</b></span>
+      <div class="range" aria-hidden="true"><span class="range-bar" style="left:0;width:100%"></span><span class="range-med" style="left:50.0%"></span></div>
+      <small>최저 100,000원 ~ 최고 700,000원</small>
+    </a>
   </div>
 </section>
 
 <section class="block">
-  <div class="block-head"><h2>분류별로 찾기</h2><a class="more" href="items/index.html">전체 분류 →</a></div>
-  <div class="grid chips">
-    <a class="chip cat" href="category/치료재료.html">치료재료 <span>208</span></a>
-    <a class="chip cat" href="category/예방접종료.html">예방접종료 <span>65</span></a>
-    <a class="chip cat" href="category/초음파-검사료진단초음파.html">초음파 검사료(진단초음파) <span>62</span></a>
-    <a class="chip cat" href="category/자기공명영상진단료mri-기본검사.html">자기공명영상진단료(MRI-기본검사) <span>53</span></a>
-    <a class="chip cat" href="category/인체조직.html">인체조직 <span>40</span></a>
-    <a class="chip cat" href="category/제증명수수료.html">제증명수수료 <span>31</span></a>
-    <a class="chip cat" href="category/영상진단-및-방사선-치료료.html">영상진단 및 방사선 치료료 <span>28</span></a>
-    <a class="chip cat" href="category/기능-검사료신경계-기능검사.html">기능 검사료(신경계 기능검사) <span>26</span></a>
-    <a class="chip cat" href="category/치과-처치수술료.html">치과 처치·수술료 <span>21</span></a>
-    <a class="chip cat" href="category/검체-검사료.html">검체 검사료 <span>16</span></a>
-    <a class="chip cat" href="category/처치-및-수술료보조생식술.html">처치 및 수술료(보조생식술) <span>15</span></a>
-    <a class="chip cat" href="category/치과의-보철료.html">치과의 보철료 <span>14</span></a>
-    <a class="chip cat" href="category/보장구.html">보장구 <span>13</span></a>
-    <a class="chip cat" href="category/처치-및-수술료기타.html">처치 및 수술료(기타) <span>12</span></a>
-    <a class="chip cat" href="category/이학요법료.html">이학요법료 <span>11</span></a>
-    <a class="chip cat" href="category/한방-시술-및-처치료.html">한방 시술 및 처치료 <span>10</span></a>
-    <a class="chip cat" href="category/기능-검사료외피-근골-기능-검사.html">기능 검사료(외피, 근골 기능 검사) <span>8</span></a>
-    <a class="chip cat" href="category/병리-검사료.html">병리 검사료 <span>8</span></a>
-    <a class="chip cat" href="category/처치-및-수술료순환기.html">처치 및 수술료(순환기) <span>8</span></a>
-    <a class="chip cat" href="category/교육상담료.html">교육상담료 <span>7</span></a>
-    <a class="chip cat" href="category/자기공명영상진단료mri-특수검사.html">자기공명영상진단료(MRI-특수검사) <span>7</span></a>
-    <a class="chip cat" href="category/초음파-검사료유도-초음파.html">초음파 검사료(유도 초음파) <span>7</span></a>
-    <a class="chip cat" href="category/초음파-검사료특수-초음파.html">초음파 검사료(특수 초음파) <span>7</span></a>
-    <a class="chip cat" href="category/한방-검사료.html">한방 검사료 <span>7</span></a>
-<a class="chip cat more-chip" href="items/index.html">+ 26개 분류 더 보기</a>  </div>
-</section>
-
-<section class="block two-col">
-  <div>
-    <div class="block-head"><h2>지역별로 보기</h2></div>
-    <div class="grid chips">
-      <a class="chip" href="region/seoul.html">서울 <span>19,588곳</span></a>
-      <a class="chip" href="region/busan.html">부산 <span>5,580곳</span></a>
-      <a class="chip" href="region/incheon.html">인천 <span>3,819곳</span></a>
-      <a class="chip" href="region/daegu.html">대구 <span>4,173곳</span></a>
-      <a class="chip" href="region/gwangju.html">광주 <span>2,309곳</span></a>
-      <a class="chip" href="region/daejeon.html">대전 <span>2,351곳</span></a>
-      <a class="chip" href="region/ulsan.html">울산 <span>1,411곳</span></a>
-      <a class="chip" href="region/gyeonggi.html">경기 <span>17,740곳</span></a>
-      <a class="chip" href="region/gangwon.html">강원 <span>1,742곳</span></a>
-      <a class="chip" href="region/chungbuk.html">충북 <span>1,938곳</span></a>
-      <a class="chip" href="region/chungnam.html">충남 <span>2,480곳</span></a>
-      <a class="chip" href="region/jeonbuk.html">전북 <span>2,528곳</span></a>
-      <a class="chip" href="region/jeonnam.html">전남 <span>2,058곳</span></a>
-      <a class="chip" href="region/gyeongbuk.html">경북 <span>2,879곳</span></a>
-      <a class="chip" href="region/gyeongnam.html">경남 <span>3,844곳</span></a>
-      <a class="chip" href="region/jeju.html">제주 <span>986곳</span></a>
-      <a class="chip" href="region/sejong.html">세종 <span>451곳</span></a>
+  <div class="block-head">
+    <div>
+      <span class="kicker">병원 규모</span>
+      <h2>병원 규모별로 보기</h2>
     </div>
   </div>
-  <div>
-    <div class="block-head"><h2>병원 규모별로 보기</h2></div>
-    <div class="grid chips">
-      <a class="chip" href="type/tertiary.html">상급종합병원 <span>47곳</span></a>
-      <a class="chip" href="type/general.html">종합병원 <span>337곳</span></a>
-      <a class="chip" href="type/hospital.html">병원 <span>1,432곳</span></a>
-      <a class="chip" href="type/nursing.html">요양병원 <span>1,299곳</span></a>
-      <a class="chip" href="type/psych.html">정신병원 <span>261곳</span></a>
-      <a class="chip" href="type/dental-h.html">치과병원 <span>245곳</span></a>
-      <a class="chip" href="type/km-h.html">한방병원 <span>616곳</span></a>
-      <a class="chip" href="type/clinic.html">의원 <span>37,544곳</span></a>
-      <a class="chip" href="type/dental-c.html">치과의원 <span>19,274곳</span></a>
-      <a class="chip" href="type/km-c.html">한의원 <span>14,822곳</span></a>
-    </div>
+  <div class="type-row">
+    <a class="type-pill" href="type/tertiary.html"><span>상급종합병원</span><b>47곳</b></a>
+    <a class="type-pill" href="type/general.html"><span>종합병원</span><b>337곳</b></a>
+    <a class="type-pill" href="type/hospital.html"><span>병원</span><b>1,432곳</b></a>
+    <a class="type-pill" href="type/nursing.html"><span>요양병원</span><b>1,299곳</b></a>
+    <a class="type-pill" href="type/psych.html"><span>정신병원</span><b>261곳</b></a>
+    <a class="type-pill" href="type/dental-h.html"><span>치과병원</span><b>245곳</b></a>
+    <a class="type-pill" href="type/km-h.html"><span>한방병원</span><b>616곳</b></a>
+    <a class="type-pill" href="type/clinic.html"><span>의원</span><b>37,544곳</b></a>
+    <a class="type-pill" href="type/dental-c.html"><span>치과의원</span><b>19,274곳</b></a>
+    <a class="type-pill" href="type/km-c.html"><span>한의원</span><b>14,822곳</b></a>
   </div>
 </section>
 
-<section class="block note">
-  <h2>이 데이터는 어떻게 갱신되나요?</h2>
-  <p>건강보험심사평가원 통계자료실에 새 ‘비급여 진료비용 및 제증명수수료 통계’가 올라오면 자동 파이프라인이 이를 감지해 정규화하고
-     이 사이트의 모든 페이지를 다시 만듭니다. 현재 반영 기준은 <strong>2026-09-29 게시 자료</strong>(보건복지부 고시 제2026-38호 「비급여 진료비용 등의 보고 및 공개에 관한 기준」)이며,
-     항목 722개(비급여) + 제증명수수료 31개 = 753개입니다.</p>
-  <p class="tiny">참고: 공개 금액은 의료기관이 신고한 값의 통계(최저·최고·평균·중간금액)이며, 같은 항목이라도 시술 범위·재료·환자 상태에 따라 실제 비용은 달라집니다.</p>
+<section class="block">
+  <div class="block-head">
+    <div>
+      <span class="kicker">분류</span>
+      <h2>분류별로 찾기</h2>
+    </div>
+    <a class="more" href="items/index.html">전체 분류 →</a>
+  </div>
+  <div class="cat-cloud">
+    <a class="cat-chip" href="category/치료재료.html">치료재료 <span>208</span></a>
+    <a class="cat-chip" href="category/예방접종료.html">예방접종료 <span>65</span></a>
+    <a class="cat-chip" href="category/초음파-검사료진단초음파.html">초음파 검사료(진단초음파) <span>62</span></a>
+    <a class="cat-chip" href="category/자기공명영상진단료mri-기본검사.html">자기공명영상진단료(MRI-기본검사) <span>53</span></a>
+    <a class="cat-chip" href="category/인체조직.html">인체조직 <span>40</span></a>
+    <a class="cat-chip" href="category/제증명수수료.html">제증명수수료 <span>31</span></a>
+    <a class="cat-chip" href="category/영상진단-및-방사선-치료료.html">영상진단 및 방사선 치료료 <span>28</span></a>
+    <a class="cat-chip" href="category/기능-검사료신경계-기능검사.html">기능 검사료(신경계 기능검사) <span>26</span></a>
+    <a class="cat-chip" href="category/치과-처치수술료.html">치과 처치·수술료 <span>21</span></a>
+    <a class="cat-chip" href="category/검체-검사료.html">검체 검사료 <span>16</span></a>
+    <a class="cat-chip" href="category/처치-및-수술료보조생식술.html">처치 및 수술료(보조생식술) <span>15</span></a>
+    <a class="cat-chip" href="category/치과의-보철료.html">치과의 보철료 <span>14</span></a>
+    <a class="cat-chip" href="category/보장구.html">보장구 <span>13</span></a>
+    <a class="cat-chip" href="category/처치-및-수술료기타.html">처치 및 수술료(기타) <span>12</span></a>
+    <a class="cat-chip" href="category/이학요법료.html">이학요법료 <span>11</span></a>
+    <a class="cat-chip" href="category/한방-시술-및-처치료.html">한방 시술 및 처치료 <span>10</span></a>
+    <a class="cat-chip" href="category/기능-검사료외피-근골-기능-검사.html">기능 검사료(외피, 근골 기능 검사) <span>8</span></a>
+    <a class="cat-chip" href="category/병리-검사료.html">병리 검사료 <span>8</span></a>
+    <a class="cat-chip" href="category/처치-및-수술료순환기.html">처치 및 수술료(순환기) <span>8</span></a>
+    <a class="cat-chip" href="category/교육상담료.html">교육상담료 <span>7</span></a>
+    <a class="cat-chip" href="category/자기공명영상진단료mri-특수검사.html">자기공명영상진단료(MRI-특수검사) <span>7</span></a>
+    <a class="cat-chip" href="category/초음파-검사료유도-초음파.html">초음파 검사료(유도 초음파) <span>7</span></a>
+    <a class="cat-chip" href="category/초음파-검사료특수-초음파.html">초음파 검사료(특수 초음파) <span>7</span></a>
+    <a class="cat-chip" href="category/한방-검사료.html">한방 검사료 <span>7</span></a>
+<a class="cat-chip" href="items/index.html">+ 26개 분류 더 보기</a>  </div>
+</section>
+
+<section class="block">
+  <div class="trust">
+    <div class="trust-main">
+      <span class="trust-dot" aria-hidden="true"></span>
+      <div>
+        <strong>2026-09-29 심평원 공개 통계 · 항목 753개 (비급여 722 + 제증명 31)</strong>
+        <p>새 통계가 올라오면 자동 파이프라인이 감지해 사이트 전체를 다시 만듭니다. 공공누리 제1유형(출처표시) · 건강보험심사평가원</p>
+      </div>
+    </div>
+    <a href="about.html">데이터 출처와 한계 →</a>
+  </div>
 </section>
 </main>
 <footer class="ftr">
-  <div class="wrap">
+  <div class="wrap ftr-in">
+    <div class="ftr-top">
+      <div class="ftr-brand"><span class="brand-mark" aria-hidden="true">₩</span><strong>비급여 진료비 지도</strong></div>
+      <nav class="ftr-links" aria-label="바닥글 메뉴">
+        <a href="index.html">홈</a>
+        <a href="items/index.html">전체 항목</a>
+        <a href="calculator.html">계산기</a>
+        <a href="about.html">데이터 출처와 한계</a>
+      </nav>
+    </div>
     <p><strong>출처</strong> · 건강보험심사평가원 「2026년 비급여 진료비용 및 제증명수수료 통계」(게시 2026-09-29, 보건복지부 고시 제2026-38호 「비급여 진료비용 등의 보고 및 공개에 관한 기준」), 공공누리 제1유형(출처표시). 이 사이트는 심평원·보건복지부와 무관한 참고용 도구입니다.</p>
-    <p></p>
-    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다. · <a href="about.html">데이터 출처와 한계</a></p>
+    <p class="ftr-note"></p>
+    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다.</p>
   </div>
 </footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="assets/app.js" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-root="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
 <meta name="description" content="요양병원 1,299개 기관 기준 비급여 진료비용 통계. 금액이 공개된 항목 241개의 최저·최고·평균·중간금액을 비교합니다. 2026년 심평원 공개 통계 기준.">
 <link rel="canonical" href="https://2827633-coder.github.io/Pickle83/type/nursing.html">
 <meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F172A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="비급여 진료비 지도">
 <meta property="og:title" content="요양병원 비급여 진료비용 통계 — 항목별 중간금액·가격대 | 비급여 진료비 지도">
@@ -15,7 +16,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='44' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://2827633-coder.github.io/Pickle83/"}, {"@type": "ListItem", "position": 2, "name": "병원 규모별"}, {"@type": "ListItem", "position": 3, "name": "요양병원"}]}, {"@type": "CollectionPage", "name": "요양병원 비급여 진료비용 통계", "url": "https://2827633-coder.github.io/Pickle83/type/nursing.html", "inLanguage": "ko-KR"}]}</script></head>
 <body class="">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -23,177 +24,273 @@
   <div class="wrap hdr-in">
     <a class="brand" href="../index.html">
       <span class="brand-mark" aria-hidden="true">₩</span>
-      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계 기준</small></span>
+      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계</small></span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="../items/index.html">전체 항목</a>
       <a href="../calculator.html">계산기</a>
       <a href="../about.html">출처·한계</a>
     </nav>
+    <form class="search" role="search" action="../items/index.html" method="get">
+      <label class="sr-only" for="q">비급여 항목 검색</label>
+      <input id="q" name="q" type="search" placeholder="항목 검색 (도수치료, MRI…)" autocomplete="off">
+      <button type="submit" aria-label="검색"><span>검색</span></button>
+    </form>
   </div>
-  <form class="wrap search" role="search" action="../items/index.html" method="get">
-    <label class="sr-only" for="q">비급여 항목 검색</label>
-    <input id="q" name="q" type="search" placeholder="항목명·병명 검색 (예: 도수치료, MRI, 대상포진)" autocomplete="off">
-    <button type="submit">검색</button>
-  </form>
 </header>
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="현재 위치">
 <a href="https://2827633-coder.github.io/Pickle83/">홈</a> <span class="sep">›</span> <span aria-current="page">병원 규모별</span> <span class="sep">›</span> <span aria-current="page">요양병원</span>  </nav>
 <header class="page-head">
-  <span class="tag">병원 규모</span>
+  <span class="kicker">병원 규모</span>
   <h1>요양병원 비급여 진료비용 통계 <span class="h1-sub">2026년 심평원 공개 통계</span></h1>
   <p class="lead">요양병원은(는) 통계 대상 기관이 <strong>1,299곳</strong>이고,     753개 공개 항목 가운데 <strong>241개</strong> 항목의 금액이 공개되어 있습니다.
     아래는 중간금액이 높은 항목과 낮은 항목입니다.</p>
 </header>
 
 <section class="block">
-  <h2>요양병원 중간금액 상위 항목</h2>
-  <div class="table-wrap">
-    <table class="data-table">
-      <thead>
-        <tr><th scope="col">항목</th><th scope="col" class="num">요양병원 중간값</th><th scope="col" class="num">최저~최고</th><th scope="col" class="num">전국 의원 중간값</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th scope="row"><a href="../item/sz6340000.html">경피적 경막외강 신경성형술</a></th>
-          <td class="num"><strong>2,050,000원</strong></td>
-          <td class="num">2,050,000원 ~ 2,050,000원</td>
-          <td class="num">1,700,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/ub0010012.html">치과임플란트(1치당) · PFM</a></th>
-          <td class="num"><strong>1,200,000원</strong></td>
-          <td class="num">900,000원 ~ 1,200,000원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/ub0010051.html">치과임플란트(1치당) · Zirconia</a></th>
-          <td class="num"><strong>1,000,000원</strong></td>
-          <td class="num">1,000,000원 ~ 1,500,000원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/ub0010011.html">치과임플란트(1치당) · Metal</a></th>
-          <td class="num"><strong>800,000원</strong></td>
-          <td class="num">800,000원 ~ 800,000원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/uw608f320.html">크라운 · PFG</a></th>
-          <td class="num"><strong>700,000원</strong></td>
-          <td class="num">700,000원 ~ 700,000원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/uw607f320.html">크라운 · Gold</a></th>
-          <td class="num"><strong>550,000원</strong></td>
-          <td class="num">400,000원 ~ 700,000원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/uw609f350.html">크라운 · Zirconia</a></th>
-          <td class="num"><strong>550,000원</strong></td>
-          <td class="num">400,000원 ~ 600,000원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1110000.html">척추-요천추 · 일반</a></th>
-          <td class="num"><strong>549,000원</strong></td>
-          <td class="num">400,000원 ~ 629,720원</td>
-          <td class="num">400,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1090000.html">척추-경추 · 일반</a></th>
-          <td class="num"><strong>534,500원</strong></td>
-          <td class="num">400,000원 ~ 598,000원</td>
-          <td class="num">400,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1100000.html">척추-흉추 · 일반</a></th>
-          <td class="num"><strong>520,000원</strong></td>
-          <td class="num">400,000원 ~ 598,000원</td>
-          <td class="num">380,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1280001.html">복부-골반 · 일반</a></th>
-          <td class="num"><strong>520,000원</strong></td>
-          <td class="num">520,000원 ~ 520,000원</td>
-          <td class="num">400,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1350001.html">혈관-뇌혈관 · 일반</a></th>
-          <td class="num"><strong>520,000원</strong></td>
-          <td class="num">520,000원 ~ 520,000원</td>
-          <td class="num">350,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1360001.html">혈관-경부혈관 · 일반</a></th>
-          <td class="num"><strong>520,000원</strong></td>
-          <td class="num">520,000원 ~ 520,000원</td>
-          <td class="num">350,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1150000.html">근골격계-견관절 · 일반</a></th>
-          <td class="num"><strong>500,000원</strong></td>
-          <td class="num">400,000원 ~ 520,000원</td>
-          <td class="num">400,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1200000.html">근골격계-슬관절 · 일반</a></th>
-          <td class="num"><strong>500,000원</strong></td>
-          <td class="num">400,000원 ~ 520,000원</td>
-          <td class="num">400,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/uz0040021.html">인레이(Inlay) 및 온레이(Onlay) 간접충전(금 등을 사용한 충전치료)-온레이 · 금</a></th>
-          <td class="num"><strong>500,000원</strong></td>
-          <td class="num">500,000원 ~ 500,000원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1160000.html">근골격계-주관절 · 일반</a></th>
-          <td class="num"><strong>460,000원</strong></td>
-          <td class="num">400,000원 ~ 520,000원</td>
-          <td class="num">382,500원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1210000.html">근골격계-발목관절 · 일반</a></th>
-          <td class="num"><strong>460,000원</strong></td>
-          <td class="num">400,000원 ~ 520,000원</td>
-          <td class="num">390,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1180000.html">근골격계-고관절 · 일반</a></th>
-          <td class="num"><strong>450,000원</strong></td>
-          <td class="num">400,000원 ~ 500,000원</td>
-          <td class="num">390,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/he1010001.html">뇌 · 일반</a></th>
-          <td class="num"><strong>440,000원</strong></td>
-          <td class="num">400,000원 ~ 520,000원</td>
-          <td class="num">400,000원</td>
-        </tr>
-      </tbody>
-    </table>
+  <div class="block-head">
+    <div><span class="kicker">금액대 한눈에</span><h2>요양병원 중간금액 상위 항목</h2></div>
+    <span class="tiny">막대 = 요양병원 신고 최저~최고 · 검은 선 = 중간금액</span>
+  </div>
+  <div class="barlist">
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/sz6340000.html">경피적 경막외강 신경성형술</a>
+        <span class="barrow-val"><b>2,050,000원</b><small>중간 · 전국 의원 1,700,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 2,050,000원 ~ 최고 2,050,000원">
+        <span class="rfill" style="left:100.00%;width:0.00%"></span>
+        <span class="rdot" style="left:100.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 2,050,000원</span><span>최고 2,050,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/ub0010012.html">치과임플란트(1치당) · PFM</a>
+        <span class="barrow-val"><b>1,200,000원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 900,000원 ~ 최고 1,200,000원">
+        <span class="rfill" style="left:43.90%;width:14.63%"></span>
+        <span class="rdot" style="left:58.54%"></span>
+      </div>
+      <div class="rscale"><span>최저 900,000원</span><span>최고 1,200,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/ub0010051.html">치과임플란트(1치당) · Zirconia</a>
+        <span class="barrow-val"><b>1,000,000원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,000,000원 ~ 최고 1,500,000원">
+        <span class="rfill" style="left:48.78%;width:24.39%"></span>
+        <span class="rdot" style="left:48.78%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,000,000원</span><span>최고 1,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/ub0010011.html">치과임플란트(1치당) · Metal</a>
+        <span class="barrow-val"><b>800,000원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 800,000원 ~ 최고 800,000원">
+        <span class="rfill" style="left:39.02%;width:0.00%"></span>
+        <span class="rdot" style="left:39.02%"></span>
+      </div>
+      <div class="rscale"><span>최저 800,000원</span><span>최고 800,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/uw608f320.html">크라운 · PFG</a>
+        <span class="barrow-val"><b>700,000원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 700,000원 ~ 최고 700,000원">
+        <span class="rfill" style="left:34.15%;width:0.00%"></span>
+        <span class="rdot" style="left:34.15%"></span>
+      </div>
+      <div class="rscale"><span>최저 700,000원</span><span>최고 700,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/uw607f320.html">크라운 · Gold</a>
+        <span class="barrow-val"><b>550,000원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 700,000원">
+        <span class="rfill" style="left:19.51%;width:14.63%"></span>
+        <span class="rdot" style="left:26.83%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 700,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/uw609f350.html">크라운 · Zirconia</a>
+        <span class="barrow-val"><b>550,000원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 600,000원">
+        <span class="rfill" style="left:19.51%;width:9.76%"></span>
+        <span class="rdot" style="left:26.83%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 600,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1110000.html">척추-요천추 · 일반</a>
+        <span class="barrow-val"><b>549,000원</b><small>중간 · 전국 의원 400,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 629,720원">
+        <span class="rfill" style="left:19.51%;width:11.21%"></span>
+        <span class="rdot" style="left:26.78%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 629,720원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1090000.html">척추-경추 · 일반</a>
+        <span class="barrow-val"><b>534,500원</b><small>중간 · 전국 의원 400,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 598,000원">
+        <span class="rfill" style="left:19.51%;width:9.66%"></span>
+        <span class="rdot" style="left:26.07%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 598,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1100000.html">척추-흉추 · 일반</a>
+        <span class="barrow-val"><b>520,000원</b><small>중간 · 전국 의원 380,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 598,000원">
+        <span class="rfill" style="left:19.51%;width:9.66%"></span>
+        <span class="rdot" style="left:25.37%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 598,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1280001.html">복부-골반 · 일반</a>
+        <span class="barrow-val"><b>520,000원</b><small>중간 · 전국 의원 400,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 520,000원 ~ 최고 520,000원">
+        <span class="rfill" style="left:25.37%;width:0.00%"></span>
+        <span class="rdot" style="left:25.37%"></span>
+      </div>
+      <div class="rscale"><span>최저 520,000원</span><span>최고 520,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1350001.html">혈관-뇌혈관 · 일반</a>
+        <span class="barrow-val"><b>520,000원</b><small>중간 · 전국 의원 350,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 520,000원 ~ 최고 520,000원">
+        <span class="rfill" style="left:25.37%;width:0.00%"></span>
+        <span class="rdot" style="left:25.37%"></span>
+      </div>
+      <div class="rscale"><span>최저 520,000원</span><span>최고 520,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1360001.html">혈관-경부혈관 · 일반</a>
+        <span class="barrow-val"><b>520,000원</b><small>중간 · 전국 의원 350,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 520,000원 ~ 최고 520,000원">
+        <span class="rfill" style="left:25.37%;width:0.00%"></span>
+        <span class="rdot" style="left:25.37%"></span>
+      </div>
+      <div class="rscale"><span>최저 520,000원</span><span>최고 520,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1150000.html">근골격계-견관절 · 일반</a>
+        <span class="barrow-val"><b>500,000원</b><small>중간 · 전국 의원 400,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 520,000원">
+        <span class="rfill" style="left:19.51%;width:5.85%"></span>
+        <span class="rdot" style="left:24.39%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 520,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1200000.html">근골격계-슬관절 · 일반</a>
+        <span class="barrow-val"><b>500,000원</b><small>중간 · 전국 의원 400,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 520,000원">
+        <span class="rfill" style="left:19.51%;width:5.85%"></span>
+        <span class="rdot" style="left:24.39%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 520,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/uz0040021.html">인레이(Inlay) 및 온레이(Onlay) 간접충전(금 등을 사용한 충전치료)-온레이 · 금</a>
+        <span class="barrow-val"><b>500,000원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 500,000원 ~ 최고 500,000원">
+        <span class="rfill" style="left:24.39%;width:0.00%"></span>
+        <span class="rdot" style="left:24.39%"></span>
+      </div>
+      <div class="rscale"><span>최저 500,000원</span><span>최고 500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1160000.html">근골격계-주관절 · 일반</a>
+        <span class="barrow-val"><b>460,000원</b><small>중간 · 전국 의원 382,500원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 520,000원">
+        <span class="rfill" style="left:19.51%;width:5.85%"></span>
+        <span class="rdot" style="left:22.44%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 520,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1210000.html">근골격계-발목관절 · 일반</a>
+        <span class="barrow-val"><b>460,000원</b><small>중간 · 전국 의원 390,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 520,000원">
+        <span class="rfill" style="left:19.51%;width:5.85%"></span>
+        <span class="rdot" style="left:22.44%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 520,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1180000.html">근골격계-고관절 · 일반</a>
+        <span class="barrow-val"><b>450,000원</b><small>중간 · 전국 의원 390,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 500,000원">
+        <span class="rfill" style="left:19.51%;width:4.88%"></span>
+        <span class="rdot" style="left:21.95%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/he1010001.html">뇌 · 일반</a>
+        <span class="barrow-val"><b>440,000원</b><small>중간 · 전국 의원 400,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 400,000원 ~ 최고 520,000원">
+        <span class="rfill" style="left:19.51%;width:5.85%"></span>
+        <span class="rdot" style="left:21.46%"></span>
+      </div>
+      <div class="rscale"><span>최저 400,000원</span><span>최고 520,000원</span></div>
+    </div>
   </div>
   <p class="tiny">금액이 공개된 항목 중 중간금액 상위 20개입니다. 단위: 원.</p>
 </section>
 
 <section class="block">
-  <h2>요양병원 중간금액 하위 항목</h2>
-  <div class="grid chips">
-    <a class="chip" href="../item/pdz110102.html">진료기록사본 · 6매 이상 <span>100원</span></a>
-    <a class="chip" href="../item/pdz110101.html">진료기록사본 · 1~5매 <span>1,000원</span></a>
-    <a class="chip" href="../item/pdz160000.html">제증명서 사본 <span>1,000원</span></a>
-    <a class="chip" href="../item/pdz170000.html">장애인증명서 <span>1,000원</span></a>
-    <a class="chip" href="../item/pdz060000.html">출생증명서 <span>3,000원</span></a>
-    <a class="chip" href="../item/pdz090002.html">확인서 · 입퇴원 <span>3,000원</span></a>
-    <a class="chip" href="../item/pdz090004.html">확인서 · 통원 <span>3,000원</span></a>
-    <a class="chip" href="../item/pdz090007.html">확인서 · 진료 <span>3,000원</span></a>
-    <a class="chip" href="../item/pdz150000.html">입원사실증명서 <span>3,000원</span></a>
-    <a class="chip" href="../item/nz0010000.html">광치료 <span>4,857원</span></a>
+  <div class="block-head"><h2>요양병원 중간금액 하위 항목</h2></div>
+  <div class="cat-cloud">
+    <a class="cat-chip" href="../item/pdz110102.html">진료기록사본 · 6매 이상 <span>100원</span></a>
+    <a class="cat-chip" href="../item/pdz110101.html">진료기록사본 · 1~5매 <span>1,000원</span></a>
+    <a class="cat-chip" href="../item/pdz160000.html">제증명서 사본 <span>1,000원</span></a>
+    <a class="cat-chip" href="../item/pdz170000.html">장애인증명서 <span>1,000원</span></a>
+    <a class="cat-chip" href="../item/pdz060000.html">출생증명서 <span>3,000원</span></a>
+    <a class="cat-chip" href="../item/pdz090002.html">확인서 · 입퇴원 <span>3,000원</span></a>
+    <a class="cat-chip" href="../item/pdz090004.html">확인서 · 통원 <span>3,000원</span></a>
+    <a class="cat-chip" href="../item/pdz090007.html">확인서 · 진료 <span>3,000원</span></a>
+    <a class="cat-chip" href="../item/pdz150000.html">입원사실증명서 <span>3,000원</span></a>
+    <a class="cat-chip" href="../item/nz0010000.html">광치료 <span>4,857원</span></a>
   </div>
 </section>
 
@@ -202,12 +299,22 @@
 </section>
 </main>
 <footer class="ftr">
-  <div class="wrap">
+  <div class="wrap ftr-in">
+    <div class="ftr-top">
+      <div class="ftr-brand"><span class="brand-mark" aria-hidden="true">₩</span><strong>비급여 진료비 지도</strong></div>
+      <nav class="ftr-links" aria-label="바닥글 메뉴">
+        <a href="../index.html">홈</a>
+        <a href="../items/index.html">전체 항목</a>
+        <a href="../calculator.html">계산기</a>
+        <a href="../about.html">데이터 출처와 한계</a>
+      </nav>
+    </div>
     <p><strong>출처</strong> · 건강보험심사평가원 「2026년 비급여 진료비용 및 제증명수수료 통계」(게시 2026-09-29, 보건복지부 고시 제2026-38호 「비급여 진료비용 등의 보고 및 공개에 관한 기준」), 공공누리 제1유형(출처표시). 이 사이트는 심평원·보건복지부와 무관한 참고용 도구입니다.</p>
-    <p></p>
-    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다. · <a href="../about.html">데이터 출처와 한계</a></p>
+    <p class="ftr-note"></p>
+    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다.</p>
   </div>
 </footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="../assets/app.js" defer></script>
 </body>
 </html>

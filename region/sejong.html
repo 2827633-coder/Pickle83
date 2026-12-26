@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-root="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
 <meta name="description" content="세종 지역 451개 의료기관의 비급여 진료비용 공개 현황. 금액이 공개된 항목 492개를 규모별·항목별로 비교합니다. 2026년 심평원 공개 통계 기준.">
 <link rel="canonical" href="https://2827633-coder.github.io/Pickle83/region/sejong.html">
 <meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F172A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="비급여 진료비 지도">
 <meta property="og:title" content="세종 비급여 진료비용 통계 — 지역 의료기관 현황과 항목별 비교 | 비급여 진료비 지도">
@@ -15,7 +16,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='44' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://2827633-coder.github.io/Pickle83/"}, {"@type": "ListItem", "position": 2, "name": "지역별"}, {"@type": "ListItem", "position": 3, "name": "세종"}]}, {"@type": "CollectionPage", "name": "세종 비급여 진료비용 통계", "url": "https://2827633-coder.github.io/Pickle83/region/sejong.html", "inLanguage": "ko-KR"}]}</script></head>
 <body class="">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -23,25 +24,25 @@
   <div class="wrap hdr-in">
     <a class="brand" href="../index.html">
       <span class="brand-mark" aria-hidden="true">₩</span>
-      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계 기준</small></span>
+      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계</small></span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="../items/index.html">전체 항목</a>
       <a href="../calculator.html">계산기</a>
       <a href="../about.html">출처·한계</a>
     </nav>
+    <form class="search" role="search" action="../items/index.html" method="get">
+      <label class="sr-only" for="q">비급여 항목 검색</label>
+      <input id="q" name="q" type="search" placeholder="항목 검색 (도수치료, MRI…)" autocomplete="off">
+      <button type="submit" aria-label="검색"><span>검색</span></button>
+    </form>
   </div>
-  <form class="wrap search" role="search" action="../items/index.html" method="get">
-    <label class="sr-only" for="q">비급여 항목 검색</label>
-    <input id="q" name="q" type="search" placeholder="항목명·병명 검색 (예: 도수치료, MRI, 대상포진)" autocomplete="off">
-    <button type="submit">검색</button>
-  </form>
 </header>
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="현재 위치">
 <a href="https://2827633-coder.github.io/Pickle83/">홈</a> <span class="sep">›</span> <span aria-current="page">지역별</span> <span class="sep">›</span> <span aria-current="page">세종</span>  </nav>
 <header class="page-head">
-  <span class="tag">지역</span>
+  <span class="kicker">지역</span>
   <h1>세종 비급여 진료비용 통계 <span class="h1-sub">2026년 심평원 공개 통계</span></h1>
   <p class="lead">세종에는 통계 대상 의료기관이 <strong>451곳</strong> 있고,
     753개 공개 항목 가운데 <strong>492개</strong> 항목의 금액이 공개되어 있습니다.
@@ -49,148 +50,246 @@
 </header>
 
 <section class="block">
-  <h2>세종 통계 대상 기관 현황</h2>
-  <div class="grid chips">
+  <div class="block-head"><h2>세종 통계 대상 기관 현황</h2></div>
+  <div class="type-row">
   </div>
   <p class="tiny">기관 수는 통계 원본의 ‘통계산출 대상기관 현황’(2026년 2월 기준)에서 가져옵니다.</p>
 </section>
 
 <section class="block">
-  <h2>세종 중간금액 상위 항목</h2>
-  <div class="table-wrap">
-    <table class="data-table">
-      <thead>
-        <tr><th scope="col">항목</th><th scope="col" class="num">세종 중간값</th><th scope="col" class="num">세종 최저~최고</th><th scope="col" class="num">전국 의원 중간값</th></tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th scope="row"><a href="../item/qz9660902.html">로봇 보조 수술 [시술시 소요재료 포함] · 전자궁적출술</a></th>
-          <td class="num"><strong>13,400,450원</strong></td>
-          <td class="num">11,991,500원 ~ 14,809,400원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/qz9660000.html">로봇 보조 수술 [시술시 소요재료 포함] · 기타</a></th>
-          <td class="num"><strong>12,996,200원</strong></td>
-          <td class="num">5,801,900원 ~ 21,289,600원</td>
-          <td class="num">9,900,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/qz9660701.html">로봇 보조 수술 [시술시 소요재료 포함] · 신부분절제술</a></th>
-          <td class="num"><strong>12,498,400원</strong></td>
-          <td class="num">12,498,400원 ~ 12,498,400원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/qz9660802.html">로봇 보조 수술 [시술시 소요재료 포함] · 전립선정낭전적출술[림프절적출 포함]</a></th>
-          <td class="num"><strong>11,942,900원</strong></td>
-          <td class="num">11,387,400원 ~ 12,498,400원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/qz9660801.html">로봇 보조 수술 [시술시 소요재료 포함] · 전립선적출술</a></th>
-          <td class="num"><strong>10,841,300원</strong></td>
-          <td class="num">10,248,500원 ~ 11,434,100원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/qz9660401.html">로봇 보조 수술 [시술시 소요재료 포함] · 갑상선 수술[낭종, 선종, 갑상선 기능항진 등]</a></th>
-          <td class="num"><strong>10,443,400원</strong></td>
-          <td class="num">8,122,500원 ~ 12,764,200원</td>
-          <td class="num">7,150,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/qz9660903.html">로봇 보조 수술 [시술시 소요재료 포함] · 부속기종양적출술[양측]</a></th>
-          <td class="num"><strong>10,251,150원</strong></td>
-          <td class="num">9,671,000원 ~ 10,831,300원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/qz9660901.html">로봇 보조 수술 [시술시 소요재료 포함] · 자궁근종절제술</a></th>
-          <td class="num"><strong>7,930,700원</strong></td>
-          <td class="num">7,350,600원 ~ 8,510,800원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/qz3730000.html">이설근전진술</a></th>
-          <td class="num"><strong>7,000,000원</strong></td>
-          <td class="num">7,000,000원 ~ 7,000,000원</td>
-          <td class="num">4,000,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/bc0301aw.html">재조합골형성단백질(RHBMP-2) 함유 골이식재 · INFUSE RHBMP-2 BONE GRAFT</a></th>
-          <td class="num"><strong>3,714,500원</strong></td>
-          <td class="num">1,966,500원 ~ 5,899,500원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/bi0204oz.html">조절성 인공수정체 · AT LISA TRI TORIC 939M(P)</a></th>
-          <td class="num"><strong>3,250,000원</strong></td>
-          <td class="num">3,000,000원 ~ 3,500,000원</td>
-          <td class="num">3,000,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/bi0203oz.html">조절성 인공수정체 · AT LISA 839MP</a></th>
-          <td class="num"><strong>3,000,000원</strong></td>
-          <td class="num">3,000,000원 ~ 3,000,000원</td>
-          <td class="num">2,841,530원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/ub0010022.html">치과임플란트(1치당) · PFG</a></th>
-          <td class="num"><strong>2,964,000원</strong></td>
-          <td class="num">1,200,000원 ~ 2,964,000원</td>
-          <td class="num">—</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/bi0211eb.html">조절성 인공수정체 · 클라레온 팬옵틱스</a></th>
-          <td class="num"><strong>2,950,000원</strong></td>
-          <td class="num">1,964,505원 ~ 3,500,000원</td>
-          <td class="num">3,301,855원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/bi0208eb.html">조절성 인공수정체 · ACRYSOF IQ PANOPTIX PRESBYOPIA-CORRECTING IOL</a></th>
-          <td class="num"><strong>2,895,000원</strong></td>
-          <td class="num">1,937,382원 ~ 3,500,000원</td>
-          <td class="num">3,000,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/sz0830000.html">추간판내 고주파 열치료술</a></th>
-          <td class="num"><strong>2,827,875원</strong></td>
-          <td class="num">2,655,750원 ~ 3,000,000원</td>
-          <td class="num">3,000,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/bi0200eb.html">조절성 인공수정체 · ACRYSOF IQ PANOPTIX TORIC PRESBYOPIA CORRECTING IOLS</a></th>
-          <td class="num"><strong>2,750,000원</strong></td>
-          <td class="num">2,300,000원 ~ 3,500,000원</td>
-          <td class="num">3,000,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/sz6410000.html">경피적 풍선확장 경막외강 신경성형</a></th>
-          <td class="num"><strong>2,744,000원</strong></td>
-          <td class="num">1,988,000원 ~ 3,500,000원</td>
-          <td class="num">2,400,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/bi0212eb.html">조절성 인공수정체 · 클라레온 팬옵틱스 토릭</a></th>
-          <td class="num"><strong>2,600,000원</strong></td>
-          <td class="num">2,332,200원 ~ 3,500,000원</td>
-          <td class="num">3,500,000원</td>
-        </tr>
-        <tr>
-          <th scope="row"><a href="../item/oz1110000.html">비밸브재건술</a></th>
-          <td class="num"><strong>2,575,000원</strong></td>
-          <td class="num">1,650,000원 ~ 3,500,000원</td>
-          <td class="num">2,000,000원</td>
-        </tr>
-      </tbody>
-    </table>
+  <div class="block-head">
+    <div><span class="kicker">금액대 한눈에</span><h2>세종 중간금액 상위 항목</h2></div>
+    <span class="tiny">막대 = 세종 신고 최저~최고 · 검은 선 = 중간금액</span>
   </div>
-  <p class="tiny">세종의 모든 의료기관 규모를 합친 구분의 중간금액이 높은 항목 20개입니다. ‘전국 의원 중간값’은 전국 의원 구분의 중간금액으로 참고용입니다. 단위: 원.</p>
+  <div class="barlist">
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz9660902.html">로봇 보조 수술 [시술시 소요재료 포함] · 전자궁적출술</a>
+        <span class="barrow-val"><b>13,400,450원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 11,991,500원 ~ 최고 14,809,400원">
+        <span class="rfill" style="left:56.33%;width:13.24%"></span>
+        <span class="rdot" style="left:62.94%"></span>
+      </div>
+      <div class="rscale"><span>최저 11,991,500원</span><span>최고 14,809,400원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz9660000.html">로봇 보조 수술 [시술시 소요재료 포함] · 기타</a>
+        <span class="barrow-val"><b>12,996,200원</b><small>중간 · 전국 의원 9,900,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 5,801,900원 ~ 최고 21,289,600원">
+        <span class="rfill" style="left:27.25%;width:72.75%"></span>
+        <span class="rdot" style="left:61.04%"></span>
+      </div>
+      <div class="rscale"><span>최저 5,801,900원</span><span>최고 21,289,600원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz9660701.html">로봇 보조 수술 [시술시 소요재료 포함] · 신부분절제술</a>
+        <span class="barrow-val"><b>12,498,400원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 12,498,400원 ~ 최고 12,498,400원">
+        <span class="rfill" style="left:58.71%;width:0.00%"></span>
+        <span class="rdot" style="left:58.71%"></span>
+      </div>
+      <div class="rscale"><span>최저 12,498,400원</span><span>최고 12,498,400원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz9660802.html">로봇 보조 수술 [시술시 소요재료 포함] · 전립선정낭전적출술[림프절적출 포함]</a>
+        <span class="barrow-val"><b>11,942,900원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 11,387,400원 ~ 최고 12,498,400원">
+        <span class="rfill" style="left:53.49%;width:5.22%"></span>
+        <span class="rdot" style="left:56.10%"></span>
+      </div>
+      <div class="rscale"><span>최저 11,387,400원</span><span>최고 12,498,400원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz9660801.html">로봇 보조 수술 [시술시 소요재료 포함] · 전립선적출술</a>
+        <span class="barrow-val"><b>10,841,300원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 10,248,500원 ~ 최고 11,434,100원">
+        <span class="rfill" style="left:48.14%;width:5.57%"></span>
+        <span class="rdot" style="left:50.92%"></span>
+      </div>
+      <div class="rscale"><span>최저 10,248,500원</span><span>최고 11,434,100원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz9660401.html">로봇 보조 수술 [시술시 소요재료 포함] · 갑상선 수술[낭종, 선종, 갑상선 기능항진 등]</a>
+        <span class="barrow-val"><b>10,443,400원</b><small>중간 · 전국 의원 7,150,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 8,122,500원 ~ 최고 12,764,200원">
+        <span class="rfill" style="left:38.15%;width:21.80%"></span>
+        <span class="rdot" style="left:49.05%"></span>
+      </div>
+      <div class="rscale"><span>최저 8,122,500원</span><span>최고 12,764,200원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz9660903.html">로봇 보조 수술 [시술시 소요재료 포함] · 부속기종양적출술[양측]</a>
+        <span class="barrow-val"><b>10,251,150원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 9,671,000원 ~ 최고 10,831,300원">
+        <span class="rfill" style="left:45.43%;width:5.45%"></span>
+        <span class="rdot" style="left:48.15%"></span>
+      </div>
+      <div class="rscale"><span>최저 9,671,000원</span><span>최고 10,831,300원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz9660901.html">로봇 보조 수술 [시술시 소요재료 포함] · 자궁근종절제술</a>
+        <span class="barrow-val"><b>7,930,700원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 7,350,600원 ~ 최고 8,510,800원">
+        <span class="rfill" style="left:34.53%;width:5.45%"></span>
+        <span class="rdot" style="left:37.25%"></span>
+      </div>
+      <div class="rscale"><span>최저 7,350,600원</span><span>최고 8,510,800원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/qz3730000.html">이설근전진술</a>
+        <span class="barrow-val"><b>7,000,000원</b><small>중간 · 전국 의원 4,000,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 7,000,000원 ~ 최고 7,000,000원">
+        <span class="rfill" style="left:32.88%;width:0.00%"></span>
+        <span class="rdot" style="left:32.88%"></span>
+      </div>
+      <div class="rscale"><span>최저 7,000,000원</span><span>최고 7,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bc0301aw.html">재조합골형성단백질(RHBMP-2) 함유 골이식재 · INFUSE RHBMP-2 BONE GRAFT</a>
+        <span class="barrow-val"><b>3,714,500원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,966,500원 ~ 최고 5,899,500원">
+        <span class="rfill" style="left:9.24%;width:18.47%"></span>
+        <span class="rdot" style="left:17.45%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,966,500원</span><span>최고 5,899,500원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bi0204oz.html">조절성 인공수정체 · AT LISA TRI TORIC 939M(P)</a>
+        <span class="barrow-val"><b>3,250,000원</b><small>중간 · 전국 의원 3,000,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 3,000,000원 ~ 최고 3,500,000원">
+        <span class="rfill" style="left:14.09%;width:2.35%"></span>
+        <span class="rdot" style="left:15.27%"></span>
+      </div>
+      <div class="rscale"><span>최저 3,000,000원</span><span>최고 3,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bi0203oz.html">조절성 인공수정체 · AT LISA 839MP</a>
+        <span class="barrow-val"><b>3,000,000원</b><small>중간 · 전국 의원 2,841,530원</small></span>
+      </div>
+      <div class="rtrack" title="최저 3,000,000원 ~ 최고 3,000,000원">
+        <span class="rfill" style="left:14.09%;width:0.00%"></span>
+        <span class="rdot" style="left:14.09%"></span>
+      </div>
+      <div class="rscale"><span>최저 3,000,000원</span><span>최고 3,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/ub0010022.html">치과임플란트(1치당) · PFG</a>
+        <span class="barrow-val"><b>2,964,000원</b><small>중간</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,200,000원 ~ 최고 2,964,000원">
+        <span class="rfill" style="left:5.64%;width:8.29%"></span>
+        <span class="rdot" style="left:13.92%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,200,000원</span><span>최고 2,964,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bi0211eb.html">조절성 인공수정체 · 클라레온 팬옵틱스</a>
+        <span class="barrow-val"><b>2,950,000원</b><small>중간 · 전국 의원 3,301,855원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,964,505원 ~ 최고 3,500,000원">
+        <span class="rfill" style="left:9.23%;width:7.21%"></span>
+        <span class="rdot" style="left:13.86%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,964,505원</span><span>최고 3,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bi0208eb.html">조절성 인공수정체 · ACRYSOF IQ PANOPTIX PRESBYOPIA-CORRECTING IOL</a>
+        <span class="barrow-val"><b>2,895,000원</b><small>중간 · 전국 의원 3,000,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,937,382원 ~ 최고 3,500,000원">
+        <span class="rfill" style="left:9.10%;width:7.34%"></span>
+        <span class="rdot" style="left:13.60%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,937,382원</span><span>최고 3,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/sz0830000.html">추간판내 고주파 열치료술</a>
+        <span class="barrow-val"><b>2,827,875원</b><small>중간 · 전국 의원 3,000,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 2,655,750원 ~ 최고 3,000,000원">
+        <span class="rfill" style="left:12.47%;width:1.62%"></span>
+        <span class="rdot" style="left:13.28%"></span>
+      </div>
+      <div class="rscale"><span>최저 2,655,750원</span><span>최고 3,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bi0200eb.html">조절성 인공수정체 · ACRYSOF IQ PANOPTIX TORIC PRESBYOPIA CORRECTING IOLS</a>
+        <span class="barrow-val"><b>2,750,000원</b><small>중간 · 전국 의원 3,000,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 2,300,000원 ~ 최고 3,500,000원">
+        <span class="rfill" style="left:10.80%;width:5.64%"></span>
+        <span class="rdot" style="left:12.92%"></span>
+      </div>
+      <div class="rscale"><span>최저 2,300,000원</span><span>최고 3,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/sz6410000.html">경피적 풍선확장 경막외강 신경성형</a>
+        <span class="barrow-val"><b>2,744,000원</b><small>중간 · 전국 의원 2,400,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,988,000원 ~ 최고 3,500,000원">
+        <span class="rfill" style="left:9.34%;width:7.10%"></span>
+        <span class="rdot" style="left:12.89%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,988,000원</span><span>최고 3,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bi0212eb.html">조절성 인공수정체 · 클라레온 팬옵틱스 토릭</a>
+        <span class="barrow-val"><b>2,600,000원</b><small>중간 · 전국 의원 3,500,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 2,332,200원 ~ 최고 3,500,000원">
+        <span class="rfill" style="left:10.95%;width:5.49%"></span>
+        <span class="rdot" style="left:12.21%"></span>
+      </div>
+      <div class="rscale"><span>최저 2,332,200원</span><span>최고 3,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/oz1110000.html">비밸브재건술</a>
+        <span class="barrow-val"><b>2,575,000원</b><small>중간 · 전국 의원 2,000,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,650,000원 ~ 최고 3,500,000원">
+        <span class="rfill" style="left:7.75%;width:8.69%"></span>
+        <span class="rdot" style="left:12.10%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,650,000원</span><span>최고 3,500,000원</span></div>
+    </div>
+  </div>
+  <p class="tiny">세종의 모든 의료기관 규모를 합친 구분의 중간금액이 높은 항목 20개입니다. ‘전국 의원’은 전국 의원 구분의 중간금액으로 참고용입니다. 단위: 원.</p>
 </section>
 
 <section class="block">
-  <h2>지역 간 중간금액 격차가 큰 항목</h2>
+  <div class="block-head">
+    <div><span class="kicker">지역 격차</span><h2>지역 간 중간금액 격차가 큰 항목</h2></div>
+  </div>
   <div class="table-wrap">
     <table class="data-table">
       <thead>
@@ -314,12 +413,22 @@
 </section>
 </main>
 <footer class="ftr">
-  <div class="wrap">
+  <div class="wrap ftr-in">
+    <div class="ftr-top">
+      <div class="ftr-brand"><span class="brand-mark" aria-hidden="true">₩</span><strong>비급여 진료비 지도</strong></div>
+      <nav class="ftr-links" aria-label="바닥글 메뉴">
+        <a href="../index.html">홈</a>
+        <a href="../items/index.html">전체 항목</a>
+        <a href="../calculator.html">계산기</a>
+        <a href="../about.html">데이터 출처와 한계</a>
+      </nav>
+    </div>
     <p><strong>출처</strong> · 건강보험심사평가원 「2026년 비급여 진료비용 및 제증명수수료 통계」(게시 2026-09-29, 보건복지부 고시 제2026-38호 「비급여 진료비용 등의 보고 및 공개에 관한 기준」), 공공누리 제1유형(출처표시). 이 사이트는 심평원·보건복지부와 무관한 참고용 도구입니다.</p>
-    <p></p>
-    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다. · <a href="../about.html">데이터 출처와 한계</a></p>
+    <p class="ftr-note"></p>
+    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다.</p>
   </div>
 </footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="../assets/app.js" defer></script>
 </body>
 </html>

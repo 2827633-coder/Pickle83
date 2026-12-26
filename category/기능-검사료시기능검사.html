@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-root="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
 <meta name="description" content="기능 검사료(시기능검사) 비급여 진료비용 6개 항목을 병원 규모별·지역별 중간금액으로 비교합니다. 의원 중간금액 공개 항목 6개. 2026년 심평원 공개 통계 기준.">
 <link rel="canonical" href="https://2827633-coder.github.io/Pickle83/category/%EA%B8%B0%EB%8A%A5-%EA%B2%80%EC%82%AC%EB%A3%8C%EC%8B%9C%EA%B8%B0%EB%8A%A5%EA%B2%80%EC%82%AC.html">
 <meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F172A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="비급여 진료비 지도">
 <meta property="og:title" content="기능 검사료(시기능검사) 비급여 진료비용 — 병원 규모·지역별 비교 (6개 항목) | 비급여 진료비 지도">
@@ -15,7 +16,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='44' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://2827633-coder.github.io/Pickle83/"}, {"@type": "ListItem", "position": 2, "name": "전체 항목", "item": "https://2827633-coder.github.io/Pickle83/items/"}, {"@type": "ListItem", "position": 3, "name": "기능 검사료(시기능검사)"}]}, {"@type": "CollectionPage", "name": "기능 검사료(시기능검사) 비급여 진료비용", "url": "https://2827633-coder.github.io/Pickle83/category/%EA%B8%B0%EB%8A%A5-%EA%B2%80%EC%82%AC%EB%A3%8C%EC%8B%9C%EA%B8%B0%EB%8A%A5%EA%B2%80%EC%82%AC.html", "inLanguage": "ko-KR"}]}</script></head>
 <body class="">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -23,31 +24,107 @@
   <div class="wrap hdr-in">
     <a class="brand" href="../index.html">
       <span class="brand-mark" aria-hidden="true">₩</span>
-      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계 기준</small></span>
+      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계</small></span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="../items/index.html">전체 항목</a>
+      <a href="../items/index.html" class="on">전체 항목</a>
       <a href="../calculator.html">계산기</a>
       <a href="../about.html">출처·한계</a>
     </nav>
+    <form class="search" role="search" action="../items/index.html" method="get">
+      <label class="sr-only" for="q">비급여 항목 검색</label>
+      <input id="q" name="q" type="search" placeholder="항목 검색 (도수치료, MRI…)" autocomplete="off">
+      <button type="submit" aria-label="검색"><span>검색</span></button>
+    </form>
   </div>
-  <form class="wrap search" role="search" action="../items/index.html" method="get">
-    <label class="sr-only" for="q">비급여 항목 검색</label>
-    <input id="q" name="q" type="search" placeholder="항목명·병명 검색 (예: 도수치료, MRI, 대상포진)" autocomplete="off">
-    <button type="submit">검색</button>
-  </form>
 </header>
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="현재 위치">
 <a href="https://2827633-coder.github.io/Pickle83/">홈</a> <span class="sep">›</span> <a href="https://2827633-coder.github.io/Pickle83/items/">전체 항목</a> <span class="sep">›</span> <span aria-current="page">기능 검사료(시기능검사)</span>  </nav>
 <header class="page-head">
-  <span class="tag">분류</span>
+  <span class="kicker">분류</span>
   <h1>기능 검사료(시기능검사) <span class="h1-sub">비급여 진료비용 6개 항목</span></h1>
   <p class="lead">기능 검사료(시기능검사) 분류에는 2026년 공개 통계 기준 <strong>6개 항목</strong>이 있으며,
-    이 가운데 의원 중간금액이 공개된 항목은 <strong>6개</strong>입니다. 표는 의원 중간금액이 높은 순으로 정렬했습니다.</p>
+    이 가운데 의원 중간금액이 공개된 항목은 <strong>6개</strong>입니다. 의원 중간금액이 높은 순으로 정렬했습니다.</p>
 </header>
 
 <section class="block">
+  <div class="block-head">
+    <div><span class="kicker">가격대 한눈에</span><h2>의원 중간금액 상위 6개</h2></div>
+    <span class="tiny">막대 = 의원 신고 최저~최고 · 검은 선 = 중간금액</span>
+  </div>
+  <div class="barlist">
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/ex7950000.html">샤임프러그 사진촬영 [편측][분석포함]</a>
+        <span class="barrow-val"><b>80,000원</b><small>중간 · 평균 188,941원</small></span>
+      </div>
+      <div class="rtrack" title="최저 8,900원 ~ 최고 3,000,000원">
+        <span class="rfill" style="left:0.24%;width:80.84%"></span>
+        <span class="rdot" style="left:2.16%"></span>
+      </div>
+      <div class="rscale"><span>최저 8,900원</span><span>최고 3,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/ez7980000.html">각막단층촬영</a>
+        <span class="barrow-val"><b>60,000원</b><small>중간 · 평균 117,211원</small></span>
+      </div>
+      <div class="rtrack" title="최저 5,300원 ~ 최고 1,000,000원">
+        <span class="rfill" style="left:0.14%;width:26.88%"></span>
+        <span class="rdot" style="left:1.62%"></span>
+      </div>
+      <div class="rscale"><span>최저 5,300원</span><span>최고 1,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/e78000000.html">눈의 계측검사[편측] · 초음파 이용</a>
+        <span class="barrow-val"><b>50,000원</b><small>중간 · 평균 69,943원</small></span>
+      </div>
+      <div class="rtrack" title="최저 5,000원 ~ 최고 1,100,000원">
+        <span class="rfill" style="left:0.14%;width:29.59%"></span>
+        <span class="rdot" style="left:1.35%"></span>
+      </div>
+      <div class="rscale"><span>최저 5,000원</span><span>최고 1,100,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/e78010000.html">눈의 계측검사[편측] · 레이저 간섭계 이용</a>
+        <span class="barrow-val"><b>37,970원</b><small>중간 · 평균 59,551원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,000원 ~ 최고 3,700,000원">
+        <span class="rfill" style="left:0.03%;width:99.97%"></span>
+        <span class="rdot" style="left:1.03%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,000원</span><span>최고 3,700,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/ez7960000.html">안구광학단층촬영</a>
+        <span class="barrow-val"><b>30,000원</b><small>중간 · 평균 50,842원</small></span>
+      </div>
+      <div class="rtrack" title="최저 5,000원 ~ 최고 600,000원">
+        <span class="rfill" style="left:0.14%;width:16.08%"></span>
+        <span class="rdot" style="left:0.81%"></span>
+      </div>
+      <div class="rscale"><span>최저 5,000원</span><span>최고 600,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/ez7990000.html">간섭에 의한 눈물 지질층 두께 측정</a>
+        <span class="barrow-val"><b>30,000원</b><small>중간 · 평균 51,756원</small></span>
+      </div>
+      <div class="rtrack" title="최저 2,000원 ~ 최고 400,000원">
+        <span class="rfill" style="left:0.05%;width:10.76%"></span>
+        <span class="rdot" style="left:0.81%"></span>
+      </div>
+      <div class="rscale"><span>최저 2,000원</span><span>최고 400,000원</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="block-head"><h2>기능 검사료(시기능검사) 전체 항목</h2></div>
   <div class="table-wrap">
     <table class="data-table">
       <caption class="sr-only">기능 검사료(시기능검사) 항목별 병원 규모·지역 중간금액</caption>
@@ -63,42 +140,42 @@
       <tbody>
         <tr>
           <th scope="row"><a href="../item/ex7950000.html">샤임프러그 사진촬영 [편측][분석포함]</a></th>
-          <td class="num">80,000원</td>
+          <td class="num"><strong>80,000원</strong></td>
           <td class="num">50,000원</td>
           <td class="num">65,100원</td>
           <td class="num">15,000원 ~ 165,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/ez7980000.html">각막단층촬영</a></th>
-          <td class="num">60,000원</td>
+          <td class="num"><strong>60,000원</strong></td>
           <td class="num">40,000원</td>
           <td class="num">119,500원</td>
           <td class="num">10,000원 ~ 250,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/e78000000.html">눈의 계측검사[편측] · 초음파 이용</a></th>
-          <td class="num">50,000원</td>
+          <td class="num"><strong>50,000원</strong></td>
           <td class="num">55,366원</td>
           <td class="num">77,610원</td>
           <td class="num">31,057원 ~ 80,345원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/e78010000.html">눈의 계측검사[편측] · 레이저 간섭계 이용</a></th>
-          <td class="num">37,970원</td>
+          <td class="num"><strong>37,970원</strong></td>
           <td class="num">41,770원</td>
           <td class="num">93,500원</td>
           <td class="num">22,500원 ~ 50,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/ez7960000.html">안구광학단층촬영</a></th>
-          <td class="num">30,000원</td>
+          <td class="num"><strong>30,000원</strong></td>
           <td class="num">50,000원</td>
           <td class="num">76,526원</td>
           <td class="num">20,000원 ~ 50,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/ez7990000.html">간섭에 의한 눈물 지질층 두께 측정</a></th>
-          <td class="num">30,000원</td>
+          <td class="num"><strong>30,000원</strong></td>
           <td class="num">30,000원</td>
           <td class="num">50,000원</td>
           <td class="num">25,700원 ~ 55,000원</td>
@@ -110,30 +187,32 @@
 </section>
 
 <section class="block">
-  <h2>이 분류에서 지역 격차가 큰 항목</h2>
+  <div class="block-head">
+    <div><span class="kicker">지역 격차</span><h2>이 분류에서 지역 격차가 큰 항목</h2></div>
+  </div>
   <ol class="rank-list">
     <li>
-      <a href="../item/ez7980000.html">각막단층촬영</a>
+      <a href="../item/ez7980000.html"><strong>각막단층촬영</strong></a>
       <span class="muted">울산 10,000원 → 대전 250,000원 <b class="ratio">×25.0</b></span>
     </li>
     <li>
-      <a href="../item/ex7950000.html">샤임프러그 사진촬영 [편측][분석포함]</a>
+      <a href="../item/ex7950000.html"><strong>샤임프러그 사진촬영 [편측][분석포함]</strong></a>
       <span class="muted">전남 15,000원 → 전북 165,000원 <b class="ratio">×11.0</b></span>
     </li>
     <li>
-      <a href="../item/e78000000.html">눈의 계측검사[편측] · 초음파 이용</a>
+      <a href="../item/e78000000.html"><strong>눈의 계측검사[편측] · 초음파 이용</strong></a>
       <span class="muted">경북 31,057원 → 강원 80,345원 <b class="ratio">×2.6</b></span>
     </li>
     <li>
-      <a href="../item/ez7960000.html">안구광학단층촬영</a>
+      <a href="../item/ez7960000.html"><strong>안구광학단층촬영</strong></a>
       <span class="muted">세종 20,000원 → 울산 50,000원 <b class="ratio">×2.5</b></span>
     </li>
     <li>
-      <a href="../item/e78010000.html">눈의 계측검사[편측] · 레이저 간섭계 이용</a>
+      <a href="../item/e78010000.html"><strong>눈의 계측검사[편측] · 레이저 간섭계 이용</strong></a>
       <span class="muted">제주 22,500원 → 충남 50,000원 <b class="ratio">×2.2</b></span>
     </li>
     <li>
-      <a href="../item/ez7990000.html">간섭에 의한 눈물 지질층 두께 측정</a>
+      <a href="../item/ez7990000.html"><strong>간섭에 의한 눈물 지질층 두께 측정</strong></a>
       <span class="muted">충북 25,700원 → 전남 55,000원 <b class="ratio">×2.1</b></span>
     </li>
   </ol>
@@ -144,12 +223,22 @@
 </section>
 </main>
 <footer class="ftr">
-  <div class="wrap">
+  <div class="wrap ftr-in">
+    <div class="ftr-top">
+      <div class="ftr-brand"><span class="brand-mark" aria-hidden="true">₩</span><strong>비급여 진료비 지도</strong></div>
+      <nav class="ftr-links" aria-label="바닥글 메뉴">
+        <a href="../index.html">홈</a>
+        <a href="../items/index.html">전체 항목</a>
+        <a href="../calculator.html">계산기</a>
+        <a href="../about.html">데이터 출처와 한계</a>
+      </nav>
+    </div>
     <p><strong>출처</strong> · 건강보험심사평가원 「2026년 비급여 진료비용 및 제증명수수료 통계」(게시 2026-09-29, 보건복지부 고시 제2026-38호 「비급여 진료비용 등의 보고 및 공개에 관한 기준」), 공공누리 제1유형(출처표시). 이 사이트는 심평원·보건복지부와 무관한 참고용 도구입니다.</p>
-    <p></p>
-    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다. · <a href="../about.html">데이터 출처와 한계</a></p>
+    <p class="ftr-note"></p>
+    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다.</p>
   </div>
 </footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="../assets/app.js" defer></script>
 </body>
 </html>

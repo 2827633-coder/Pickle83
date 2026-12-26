@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-root="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
 <meta name="description" content="인체조직 비급여 진료비용 40개 항목을 병원 규모별·지역별 중간금액으로 비교합니다. 의원 중간금액 공개 항목 14개. 2026년 심평원 공개 통계 기준.">
 <link rel="canonical" href="https://2827633-coder.github.io/Pickle83/category/%EC%9D%B8%EC%B2%B4%EC%A1%B0%EC%A7%81.html">
 <meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0F172A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="비급여 진료비 지도">
 <meta property="og:title" content="인체조직 비급여 진료비용 — 병원 규모·지역별 비교 (40개 항목) | 비급여 진료비 지도">
@@ -15,7 +16,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='44' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://2827633-coder.github.io/Pickle83/"}, {"@type": "ListItem", "position": 2, "name": "전체 항목", "item": "https://2827633-coder.github.io/Pickle83/items/"}, {"@type": "ListItem", "position": 3, "name": "인체조직"}]}, {"@type": "CollectionPage", "name": "인체조직 비급여 진료비용", "url": "https://2827633-coder.github.io/Pickle83/category/%EC%9D%B8%EC%B2%B4%EC%A1%B0%EC%A7%81.html", "inLanguage": "ko-KR"}]}</script></head>
 <body class="">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -23,31 +24,173 @@
   <div class="wrap hdr-in">
     <a class="brand" href="../index.html">
       <span class="brand-mark" aria-hidden="true">₩</span>
-      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계 기준</small></span>
+      <span class="brand-txt"><strong>비급여 진료비 지도</strong><small>2026-09-29 심평원 공개 통계</small></span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
-      <a href="../items/index.html">전체 항목</a>
+      <a href="../items/index.html" class="on">전체 항목</a>
       <a href="../calculator.html">계산기</a>
       <a href="../about.html">출처·한계</a>
     </nav>
+    <form class="search" role="search" action="../items/index.html" method="get">
+      <label class="sr-only" for="q">비급여 항목 검색</label>
+      <input id="q" name="q" type="search" placeholder="항목 검색 (도수치료, MRI…)" autocomplete="off">
+      <button type="submit" aria-label="검색"><span>검색</span></button>
+    </form>
   </div>
-  <form class="wrap search" role="search" action="../items/index.html" method="get">
-    <label class="sr-only" for="q">비급여 항목 검색</label>
-    <input id="q" name="q" type="search" placeholder="항목명·병명 검색 (예: 도수치료, MRI, 대상포진)" autocomplete="off">
-    <button type="submit">검색</button>
-  </form>
 </header>
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="현재 위치">
 <a href="https://2827633-coder.github.io/Pickle83/">홈</a> <span class="sep">›</span> <a href="https://2827633-coder.github.io/Pickle83/items/">전체 항목</a> <span class="sep">›</span> <span aria-current="page">인체조직</span>  </nav>
 <header class="page-head">
-  <span class="tag">분류</span>
+  <span class="kicker">분류</span>
   <h1>인체조직 <span class="h1-sub">비급여 진료비용 40개 항목</span></h1>
   <p class="lead">인체조직 분류에는 2026년 공개 통계 기준 <strong>40개 항목</strong>이 있으며,
-    이 가운데 의원 중간금액이 공개된 항목은 <strong>14개</strong>입니다. 표는 의원 중간금액이 높은 순으로 정렬했습니다.</p>
+    이 가운데 의원 중간금액이 공개된 항목은 <strong>14개</strong>입니다. 의원 중간금액이 높은 순으로 정렬했습니다.</p>
 </header>
 
 <section class="block">
+  <div class="block-head">
+    <div><span class="kicker">가격대 한눈에</span><h2>의원 중간금액 상위 12개</h2></div>
+    <span class="tiny">막대 = 의원 신고 최저~최고 · 검은 선 = 중간금액</span>
+  </div>
+  <div class="barlist">
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01131.html">동종진피(IMPLANT용-유방재건술용 제외) · ARTHROFLEX</a>
+        <span class="barrow-val"><b>5,000,000원</b><small>중간 · 평균 5,000,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 5,000,000원 ~ 최고 5,000,000원">
+        <span class="rfill" style="left:100.00%;width:0.00%"></span>
+        <span class="rdot" style="left:100.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 5,000,000원</span><span>최고 5,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01025.html">동종진피(IMPLANT용-유방재건술용 제외) · ENDERM LINK</a>
+        <span class="barrow-val"><b>3,000,000원</b><small>중간 · 평균 3,333,333원</small></span>
+      </div>
+      <div class="rtrack" title="최저 3,000,000원 ~ 최고 4,000,000원">
+        <span class="rfill" style="left:60.00%;width:20.00%"></span>
+        <span class="rdot" style="left:60.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 3,000,000원</span><span>최고 4,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01013.html">동종진피(IMPLANT용-유방재건술용 제외) · CGDERM  IMPLANT</a>
+        <span class="barrow-val"><b>2,500,000원</b><small>중간 · 평균 2,500,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 2,500,000원 ~ 최고 2,500,000원">
+        <span class="rfill" style="left:50.00%;width:0.00%"></span>
+        <span class="rdot" style="left:50.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 2,500,000원</span><span>최고 2,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01079.html">동종진피(IMPLANT용-유방재건술용 제외) · MYDERM IMPLANT</a>
+        <span class="barrow-val"><b>2,500,000원</b><small>중간 · 평균 2,500,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 2,000,000원 ~ 최고 3,000,000원">
+        <span class="rfill" style="left:40.00%;width:20.00%"></span>
+        <span class="rdot" style="left:50.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 2,000,000원</span><span>최고 3,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01225.html">동종진피(IMPLANT용-유방재건술용 제외) · WITHDERM</a>
+        <span class="barrow-val"><b>2,500,000원</b><small>중간 · 평균 2,480,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,900,000원 ~ 최고 3,000,000원">
+        <span class="rfill" style="left:38.00%;width:22.00%"></span>
+        <span class="rdot" style="left:50.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,900,000원</span><span>최고 3,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01115.html">동종진피(IMPLANT용-유방재건술용 제외) · CGDERM ONE-STEP</a>
+        <span class="barrow-val"><b>2,000,000원</b><small>중간 · 평균 1,933,333원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,000,000원 ~ 최고 2,800,000원">
+        <span class="rfill" style="left:20.00%;width:36.00%"></span>
+        <span class="rdot" style="left:40.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,000,000원</span><span>최고 2,800,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01514.html">동종진피(IMPLANT용-유방재건술용 제외) · SUREDERM BCS, SUREDERM REPAIR</a>
+        <span class="barrow-val"><b>1,900,000원</b><small>중간 · 평균 2,014,286원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,200,000원 ~ 최고 3,300,000원">
+        <span class="rfill" style="left:24.00%;width:42.00%"></span>
+        <span class="rdot" style="left:38.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,200,000원</span><span>최고 3,300,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01245.html">동종진피(IMPLANT용-유방재건술용 제외) · SDERMHD-IMPLANT</a>
+        <span class="barrow-val"><b>1,500,000원</b><small>중간 · 평균 1,666,667원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,500,000원 ~ 최고 2,000,000원">
+        <span class="rfill" style="left:30.00%;width:10.00%"></span>
+        <span class="rdot" style="left:30.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,500,000원</span><span>최고 2,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01414.html">동종진피(IMPLANT용-유방재건술용 제외) · BELLACELL HD(벨라셀 에이치디), SUREDERM HD(슈어덤 에이치디), SUREDERM HD  UROMAX(슈어덤 에이치디유로맥스), BELLACELL HD R(벨라셀 에이치디 알), SUREDERM UROMAX GOLD(슈어덤  유로맥스 골드)</a>
+        <span class="barrow-val"><b>1,400,000원</b><small>중간 · 평균 1,633,333원</small></span>
+      </div>
+      <div class="rtrack" title="최저 500,000원 ~ 최고 3,000,000원">
+        <span class="rfill" style="left:10.00%;width:50.00%"></span>
+        <span class="rdot" style="left:28.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 500,000원</span><span>최고 3,000,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01019.html">동종진피(IMPLANT용-유방재건술용 제외) · MEGADERM</a>
+        <span class="barrow-val"><b>1,200,000원</b><small>중간 · 평균 1,430,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 100,000원 ~ 최고 3,050,000원">
+        <span class="rfill" style="left:2.00%;width:59.00%"></span>
+        <span class="rdot" style="left:24.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 100,000원</span><span>최고 3,050,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01097.html">동종진피(IMPLANT용-유방재건술용 제외) · SCDERM</a>
+        <span class="barrow-val"><b>1,150,000원</b><small>중간 · 평균 1,150,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 800,000원 ~ 최고 1,500,000원">
+        <span class="rfill" style="left:16.00%;width:14.00%"></span>
+        <span class="rdot" style="left:23.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 800,000원</span><span>최고 1,500,000원</span></div>
+    </div>
+    <div class="barrow">
+      <div class="barrow-head">
+        <a class="barrow-name" href="../item/bts01016.html">동종진피(IMPLANT용-유방재건술용 제외) · IMPLANT ALLODERM(SELECT)</a>
+        <span class="barrow-val"><b>1,000,000원</b><small>중간 · 평균 1,000,000원</small></span>
+      </div>
+      <div class="rtrack" title="최저 1,000,000원 ~ 최고 1,000,000원">
+        <span class="rfill" style="left:20.00%;width:0.00%"></span>
+        <span class="rdot" style="left:20.00%"></span>
+      </div>
+      <div class="rscale"><span>최저 1,000,000원</span><span>최고 1,000,000원</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="block-head"><h2>인체조직 전체 항목</h2></div>
   <div class="table-wrap">
     <table class="data-table">
       <caption class="sr-only">인체조직 항목별 병원 규모·지역 중간금액</caption>
@@ -63,98 +206,98 @@
       <tbody>
         <tr>
           <th scope="row"><a href="../item/bts01131.html">동종진피(IMPLANT용-유방재건술용 제외) · ARTHROFLEX</a></th>
-          <td class="num">5,000,000원</td>
+          <td class="num"><strong>5,000,000원</strong></td>
           <td class="num">4,000,000원</td>
           <td class="num">3,060,895원</td>
           <td class="num">2,420,890원 ~ 4,900,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01025.html">동종진피(IMPLANT용-유방재건술용 제외) · ENDERM LINK</a></th>
-          <td class="num">3,000,000원</td>
+          <td class="num"><strong>3,000,000원</strong></td>
           <td class="num">2,500,000원</td>
           <td class="num">1,771,000원</td>
           <td class="num">1,900,000원 ~ 4,000,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01013.html">동종진피(IMPLANT용-유방재건술용 제외) · CGDERM  IMPLANT</a></th>
-          <td class="num">2,500,000원</td>
+          <td class="num"><strong>2,500,000원</strong></td>
           <td class="num">800,000원</td>
           <td class="num">1,273,725원</td>
           <td class="num">45,500원 ~ 1,619,200원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01079.html">동종진피(IMPLANT용-유방재건술용 제외) · MYDERM IMPLANT</a></th>
-          <td class="num">2,500,000원</td>
+          <td class="num"><strong>2,500,000원</strong></td>
           <td class="num">2,500,000원</td>
           <td class="num">509,740원</td>
           <td class="num">38,766원 ~ 3,000,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01225.html">동종진피(IMPLANT용-유방재건술용 제외) · WITHDERM</a></th>
-          <td class="num">2,500,000원</td>
+          <td class="num"><strong>2,500,000원</strong></td>
           <td class="num">2,050,000원</td>
           <td class="num">244,610원</td>
           <td class="num">660,000원 ~ 2,850,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01115.html">동종진피(IMPLANT용-유방재건술용 제외) · CGDERM ONE-STEP</a></th>
-          <td class="num">2,000,000원</td>
+          <td class="num"><strong>2,000,000원</strong></td>
           <td class="num">2,450,000원</td>
           <td class="num">1,165,919원</td>
           <td class="num">54,000원 ~ 2,051,760원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01514.html">동종진피(IMPLANT용-유방재건술용 제외) · SUREDERM BCS, SUREDERM REPAIR</a></th>
-          <td class="num">1,900,000원</td>
+          <td class="num"><strong>1,900,000원</strong></td>
           <td class="num">2,000,000원</td>
           <td class="num">1,650,000원</td>
           <td class="num">1,290,000원 ~ 2,250,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01245.html">동종진피(IMPLANT용-유방재건술용 제외) · SDERMHD-IMPLANT</a></th>
-          <td class="num">1,500,000원</td>
+          <td class="num"><strong>1,500,000원</strong></td>
           <td class="num">2,500,000원</td>
           <td class="num">2,200,000원</td>
           <td class="num">1,005,000원 ~ 3,720,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01414.html">동종진피(IMPLANT용-유방재건술용 제외) · BELLACELL HD(벨라셀 에이치디), SUREDERM HD(슈어덤 에이치디), SUREDERM HD  UROMAX(슈어덤 에이치디유로맥스), BELLACELL HD R(벨라셀 에이치디 알), SUREDERM UROMAX GOLD(슈어덤  유로맥스 골드)</a></th>
-          <td class="num">1,400,000원</td>
+          <td class="num"><strong>1,400,000원</strong></td>
           <td class="num">2,610,000원</td>
           <td class="num">1,546,000원</td>
           <td class="num">858,000원 ~ 3,135,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01019.html">동종진피(IMPLANT용-유방재건술용 제외) · MEGADERM</a></th>
-          <td class="num">1,200,000원</td>
+          <td class="num"><strong>1,200,000원</strong></td>
           <td class="num">2,200,000원</td>
           <td class="num">209,300원</td>
           <td class="num">61,050원 ~ 1,800,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01097.html">동종진피(IMPLANT용-유방재건술용 제외) · SCDERM</a></th>
-          <td class="num">1,150,000원</td>
+          <td class="num"><strong>1,150,000원</strong></td>
           <td class="num">3,000,000원</td>
           <td class="num">978,410원</td>
           <td class="num">66,525원 ~ 3,883,440원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01016.html">동종진피(IMPLANT용-유방재건술용 제외) · IMPLANT ALLODERM(SELECT)</a></th>
-          <td class="num">1,000,000원</td>
+          <td class="num"><strong>1,000,000원</strong></td>
           <td class="num">350,000원</td>
           <td class="num">1,710,500원</td>
           <td class="num">190,440원 ~ 5,382,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01045.html">동종진피(IMPLANT용-유방재건술용 제외) · SDERMFD-IMPLANT, HD IMPLANT</a></th>
-          <td class="num">900,000원</td>
+          <td class="num"><strong>900,000원</strong></td>
           <td class="num">2,500,000원</td>
           <td class="num">3,080,000원</td>
           <td class="num">71,400원 ~ 3,080,000원</td>
         </tr>
         <tr>
           <th scope="row"><a href="../item/bts01314.html">동종진피(IMPLANT용-유방재건술용 제외) · SUREDERM(슈어덤), SUREDERM UROMAX (슈어덤 유로맥스)</a></th>
-          <td class="num">750,000원</td>
+          <td class="num"><strong>750,000원</strong></td>
           <td class="num">2,000,000원</td>
           <td class="num">693,100원</td>
           <td class="num">84,464원 ~ 2,500,000원</td>
@@ -348,46 +491,48 @@
 </section>
 
 <section class="block">
-  <h2>이 분류에서 지역 격차가 큰 항목</h2>
+  <div class="block-head">
+    <div><span class="kicker">지역 격차</span><h2>이 분류에서 지역 격차가 큰 항목</h2></div>
+  </div>
   <ol class="rank-list">
     <li>
-      <a href="../item/bts01079.html">동종진피(IMPLANT용-유방재건술용 제외) · MYDERM IMPLANT</a>
+      <a href="../item/bts01079.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · MYDERM IMPLANT</strong></a>
       <span class="muted">경북 38,766원 → 인천 3,000,000원 <b class="ratio">×77.4</b></span>
     </li>
     <li>
-      <a href="../item/bts01097.html">동종진피(IMPLANT용-유방재건술용 제외) · SCDERM</a>
+      <a href="../item/bts01097.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · SCDERM</strong></a>
       <span class="muted">강원 66,525원 → 경남 3,883,440원 <b class="ratio">×58.4</b></span>
     </li>
     <li>
-      <a href="../item/bts01024.html">동종진피(IMPLANT용-유방재건술용 제외) · DERMACELL(MESHED/UNMESHED)</a>
+      <a href="../item/bts01024.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · DERMACELL(MESHED/UNMESHED)</strong></a>
       <span class="muted">부산 78,200원 → 서울 4,447,810원 <b class="ratio">×56.9</b></span>
     </li>
     <li>
-      <a href="../item/bts01055.html">동종진피(IMPLANT용-유방재건술용 제외) · PZB SKIN IMPLANT, ALLOSYS D</a>
+      <a href="../item/bts01055.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · PZB SKIN IMPLANT, ALLOSYS D</strong></a>
       <span class="muted">울산 49,500원 → 서울 2,510,000원 <b class="ratio">×50.7</b></span>
     </li>
     <li>
-      <a href="../item/bts01032.html">동종진피(IMPLANT용-유방재건술용 제외) · ALLOMEND</a>
+      <a href="../item/bts01032.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · ALLOMEND</strong></a>
       <span class="muted">충남 56,868원 → 경기 2,800,000원 <b class="ratio">×49.2</b></span>
     </li>
     <li>
-      <a href="../item/bts01113.html">동종진피(IMPLANT용-유방재건술용 제외) · CGCRYODERM - IMPLANT</a>
+      <a href="../item/bts01113.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · CGCRYODERM - IMPLANT</strong></a>
       <span class="muted">광주 61,330원 → 경기 2,735,115원 <b class="ratio">×44.6</b></span>
     </li>
     <li>
-      <a href="../item/bts01045.html">동종진피(IMPLANT용-유방재건술용 제외) · SDERMFD-IMPLANT, HD IMPLANT</a>
+      <a href="../item/bts01045.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · SDERMFD-IMPLANT, HD IMPLANT</strong></a>
       <span class="muted">경남 71,400원 → 경기 3,080,000원 <b class="ratio">×43.1</b></span>
     </li>
     <li>
-      <a href="../item/bts01313.html">동종진피(IMPLANT용-유방재건술용 제외) · CGDERM MATRIX - IMPLANT</a>
+      <a href="../item/bts01313.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · CGDERM MATRIX - IMPLANT</strong></a>
       <span class="muted">충남 35,600원 → 부산 1,403,520원 <b class="ratio">×39.4</b></span>
     </li>
     <li>
-      <a href="../item/bts01115.html">동종진피(IMPLANT용-유방재건술용 제외) · CGDERM ONE-STEP</a>
+      <a href="../item/bts01115.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · CGDERM ONE-STEP</strong></a>
       <span class="muted">대구 54,000원 → 울산 2,051,760원 <b class="ratio">×38.0</b></span>
     </li>
     <li>
-      <a href="../item/bts01013.html">동종진피(IMPLANT용-유방재건술용 제외) · CGDERM  IMPLANT</a>
+      <a href="../item/bts01013.html"><strong>동종진피(IMPLANT용-유방재건술용 제외) · CGDERM  IMPLANT</strong></a>
       <span class="muted">경북 45,500원 → 대구 1,619,200원 <b class="ratio">×35.6</b></span>
     </li>
   </ol>
@@ -398,12 +543,22 @@
 </section>
 </main>
 <footer class="ftr">
-  <div class="wrap">
+  <div class="wrap ftr-in">
+    <div class="ftr-top">
+      <div class="ftr-brand"><span class="brand-mark" aria-hidden="true">₩</span><strong>비급여 진료비 지도</strong></div>
+      <nav class="ftr-links" aria-label="바닥글 메뉴">
+        <a href="../index.html">홈</a>
+        <a href="../items/index.html">전체 항목</a>
+        <a href="../calculator.html">계산기</a>
+        <a href="../about.html">데이터 출처와 한계</a>
+      </nav>
+    </div>
     <p><strong>출처</strong> · 건강보험심사평가원 「2026년 비급여 진료비용 및 제증명수수료 통계」(게시 2026-09-29, 보건복지부 고시 제2026-38호 「비급여 진료비용 등의 보고 및 공개에 관한 기준」), 공공누리 제1유형(출처표시). 이 사이트는 심평원·보건복지부와 무관한 참고용 도구입니다.</p>
-    <p></p>
-    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다. · <a href="../about.html">데이터 출처와 한계</a></p>
+    <p class="ftr-note"></p>
+    <p>공개 금액은 의료기관이 신고한 자료 기준이며 실제 청구액과 다를 수 있습니다. 특정 의료기관의 추천·광고·알선이 아닙니다.</p>
   </div>
 </footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="../assets/app.js" defer></script>
 </body>
 </html>
