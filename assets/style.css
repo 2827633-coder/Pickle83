@@ -76,11 +76,21 @@ main.wrap{padding-top:18px; padding-bottom:56px}
 .crumbs .sep{margin:0 4px; color:#C2CEDD}
 
 /* ---------- 공용 ---------- */
-.block{margin:44px 0}
+.block{margin:48px 0}
 .block-head{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; margin-bottom:16px}
 .block-head h2{font-size:clamp(1.3rem,2.1vw,1.62rem); margin:0; letter-spacing:-.04em; line-height:1.25; font-weight:800}
-.kicker{display:inline-block; font-size:.78rem; font-weight:800; color:var(--brand-600); letter-spacing:.02em; margin-bottom:4px}
+.sec-head{max-width:800px; margin:0 auto 22px; text-align:center}
+.sec-head h2{font-size:clamp(1.5rem,2.8vw,2.08rem); margin:0; letter-spacing:-.045em; line-height:1.28; font-weight:800}
+.vs-row{display:flex; align-items:center; justify-content:center; gap:12px; margin-top:16px; flex-wrap:wrap}
+.vs-pill{display:inline-flex; align-items:center; padding:8px 18px; border-radius:999px; font-size:.84rem; font-weight:800; color:#fff; letter-spacing:-.02em; box-shadow:0 6px 14px rgba(15,23,42,.10)}
+.vs-pill.coral{background:linear-gradient(180deg,#FF976B,#FF6B3D)}
+.vs-pill.blue{background:linear-gradient(180deg,#4C9CFF,#2F7BF6)}
+.vs-badge{display:inline-grid; place-items:center; width:34px; height:34px; border-radius:50%; background:#111827; color:#fff; font-weight:900; font-size:.76rem; letter-spacing:.02em; box-shadow:0 6px 14px rgba(15,23,42,.18)}
 .more{font-size:.88rem; font-weight:700; color:var(--brand-700); white-space:nowrap}
+.more-row{display:flex; justify-content:center; margin-top:20px}
+.more-pill{display:inline-flex; align-items:center; gap:4px; padding:10px 20px; border-radius:999px; background:#fff; border:1px solid var(--line-2); font-size:.86rem; font-weight:800; color:var(--ink-2); box-shadow:var(--shadow-sm); transition:.15s}
+.more-pill:hover{text-decoration:none; border-color:var(--brand); color:var(--brand-700); background:var(--brand-weak)}
+.tiny.center{text-align:center}
 .lead{color:var(--ink-3); margin:0 0 14px; font-size:1rem}
 .tiny{font-size:.8rem; color:var(--muted); margin:10px 0 0; line-height:1.55}
 .muted{color:var(--muted)}
@@ -111,9 +121,7 @@ a.tag:hover{background:var(--brand-weak-2); text-decoration:none}
 .hero.single{grid-template-columns:1fr; padding:46px 40px}
 .hero.single h1{font-size:clamp(1.9rem,3.6vw,2.8rem)}
 .hero-copy{position:relative; z-index:1}
-.eyebrow{display:inline-flex; align-items:center; gap:6px; background:rgba(255,255,255,.10); color:#BFD7FF; border-radius:999px;
-  padding:6px 13px; font-size:.78rem; font-weight:700; letter-spacing:.01em; margin:0}
-.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem); line-height:1.1; letter-spacing:-.05em; margin:16px 0 14px; font-weight:800; color:#fff}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem); line-height:1.1; letter-spacing:-.05em; margin:0 0 14px; font-weight:800; color:#fff}
 .hero h1 .hl{background:linear-gradient(100deg,#7AB6FF,#4F9CFF 60%,#93C5FD); -webkit-background-clip:text; background-clip:text; color:transparent}
 .hero-sub{font-size:1.04rem; color:#B8C5DC; margin:0 0 22px; line-height:1.55}
 .hero-sub b{color:#fff; font-weight:800; font-variant-numeric:tabular-nums}
@@ -166,17 +174,26 @@ a.tag:hover{background:var(--brand-weak-2); text-decoration:none}
 .gauge-pin:after{content:""; position:absolute; left:50%; bottom:-8px; margin-left:-4px; border:4px solid transparent; border-top-color:var(--ink)}
 .gauge-labels{display:flex; justify-content:space-between; gap:8px; margin-top:10px; font-size:.72rem; color:var(--muted); font-variant-numeric:tabular-nums}
 
-/* ---------- 격차 쇼크 카드 ---------- */
-.gap-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
-.gap-card{position:relative; display:flex; flex-direction:column; gap:2px; background:var(--surface); border-radius:var(--r-lg); padding:18px 18px 16px;
-  border:1px solid var(--line); color:var(--ink); box-shadow:var(--shadow-sm); transition:transform .16s, box-shadow .16s, border-color .16s}
-.gap-card:hover{text-decoration:none; transform:translateY(-3px); box-shadow:var(--shadow-md); border-color:#C7DCFC}
-.gap-top{display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px}
-.gap-topic{font-size:.72rem; font-weight:800; color:var(--muted); letter-spacing:.01em}
-.gap-badge{font-size:.72rem; font-weight:800; color:#fff; background:var(--bad); border-radius:999px; padding:3px 9px; white-space:nowrap; letter-spacing:-.01em}
-.gap-card h3{font-size:1.06rem; font-weight:800; letter-spacing:-.03em; margin:0; line-height:1.3}
-.gap-sub{font-size:.8rem; color:var(--muted); margin:2px 0 0}
-.gap-sub b{color:var(--ink); font-variant-numeric:tabular-nums}
+/* ---------- 카드 공통 (레퍼런스: 둥근 세로형 카드 + 3D 아이콘 + 검은 원형 → 버튼) ---------- */
+.gap-grid,.qgrid,.feat-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+.gap-card,.qcard,.feat-card{position:relative; display:flex; flex-direction:column; background:#fff; border:1px solid #E9ECF2; border-radius:24px;
+  padding:20px 18px 18px; color:var(--ink); box-shadow:0 4px 18px rgba(15,23,42,.04); transition:transform .18s, box-shadow .18s, border-color .18s}
+.gap-card:hover,.qcard:hover,.feat-card:hover{text-decoration:none; transform:translateY(-4px); box-shadow:0 18px 42px rgba(15,23,42,.10); border-color:#D5E2F6}
+.card-top{display:flex; align-items:center; justify-content:center; min-height:28px}
+.card-fig{display:grid; place-items:center; padding:8px 0 12px}
+.card-fig img{display:block; width:min(150px,78%); height:auto; aspect-ratio:1/1; object-fit:contain; mix-blend-mode:multiply}
+.card-foot{display:flex; align-items:flex-end; justify-content:space-between; gap:10px; margin-top:auto}
+.card-copy{min-width:0}
+.card-arrow{flex:0 0 auto; display:inline-grid; place-items:center; width:34px; height:34px; border-radius:50%; background:#111827; color:#fff;
+  font-size:1rem; font-weight:800; line-height:1; transition:background .16s, transform .16s}
+.gap-card:hover .card-arrow,.qcard:hover .card-arrow,.feat-card:hover .card-arrow{background:var(--brand); transform:translateX(3px)}
+.card-cap{font-size:.78rem; color:var(--muted); margin:4px 0 0}
+.card-cap b{color:var(--ink); font-variant-numeric:tabular-nums}
+
+/* 격차 쇼크 카드 */
+.gap-badge{font-size:.74rem; font-weight:800; color:#fff; background:linear-gradient(180deg,#FF6B7A,#F43F5E); border-radius:999px; padding:5px 12px; white-space:nowrap; letter-spacing:-.02em}
+.gap-card h3{font-size:1.08rem; font-weight:800; letter-spacing:-.035em; margin:0; line-height:1.3}
+.gap-card .range{margin:14px 0 6px}
 .range{position:relative; height:10px; border-radius:999px; margin:16px 0 6px;
   background:linear-gradient(90deg,#DBEAFE 0%,#93C5FD 40%,#FCA5A5 100%)}
 .range-bar{position:absolute; top:0; bottom:0; border-radius:999px; background:linear-gradient(90deg,#60A5FA,#3B82F6 55%,#F43F5E 100%)}
@@ -185,15 +202,12 @@ a.tag:hover{background:var(--brand-weak-2); text-decoration:none}
 .gap-ends span:last-child{color:var(--bad); font-weight:700}
 
 /* ---------- 빠른 탐색 카드 ---------- */
-.qgrid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
-.qcard{display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:var(--r-lg); padding:18px; color:var(--ink);
-  box-shadow:var(--shadow-sm); transition:transform .16s, box-shadow .16s, border-color .16s}
-.qcard:hover{text-decoration:none; transform:translateY(-3px); box-shadow:var(--shadow-md); border-color:#C7DCFC}
-.q-emoji{display:grid; place-items:center; width:46px; height:46px; border-radius:14px; background:var(--brand-weak); font-size:1.35rem; margin-bottom:12px}
-.qcard h3{font-size:1.04rem; font-weight:800; letter-spacing:-.03em; margin:0 0 4px; line-height:1.3}
-.q-hook{font-size:.84rem; color:var(--ink-3); margin:0; line-height:1.45}
-.q-hook b{font-variant-numeric:tabular-nums; font-weight:800}
-.q-more{margin-top:12px; font-size:.78rem; font-weight:700; color:var(--brand-700)}
+.qcard{padding:22px 18px 18px}
+.q-cap{font-size:.8rem; font-weight:800; line-height:1.45; letter-spacing:-.02em; margin:0 0 2px; min-height:2.9em}
+.qcard.tone-coral .q-cap{color:#FF6B3D}
+.qcard.tone-blue .q-cap{color:var(--brand-600)}
+.qcard h3{font-size:1.05rem; font-weight:800; letter-spacing:-.035em; margin:0; line-height:1.32}
+.q-meta{font-size:.73rem; color:var(--faint); margin:7px 0 0; font-weight:600}
 
 /* ---------- 대한민국 17개 시·도 타일 지도 ---------- */
 .map-wrap{display:grid; grid-template-columns:1.55fr 1fr; gap:18px; align-items:stretch}
@@ -230,25 +244,23 @@ a.tag:hover{background:var(--brand-weak-2); text-decoration:none}
 .t-jeju{grid-column:4 / span 2; grid-row:6}
 .map-info{display:flex; flex-direction:column; justify-content:center; gap:4px; background:linear-gradient(160deg,#0F172A 0%,#16264C 100%);
   color:#fff; border-radius:var(--r-lg); padding:26px; box-shadow:var(--shadow-md); min-height:200px}
-.map-info-k{font-size:.76rem; font-weight:800; color:#8FB8FF; letter-spacing:.02em}
 .map-info strong{font-size:2.1rem; font-weight:800; letter-spacing:-.04em; line-height:1.15}
 .map-info p{margin:6px 0 0; font-size:.9rem; color:#C3D0E6; line-height:1.6}
 .map-info p b{color:#fff; font-variant-numeric:tabular-nums}
 .map-go{margin-top:14px; display:inline-flex; align-items:center; gap:4px; font-size:.84rem; font-weight:800; color:#7AB6FF}
 
 /* ---------- 많이 찾는 비급여 카드 ---------- */
-.feat-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
-.feat-card{display:flex; flex-direction:column; gap:2px; background:var(--surface); border:1px solid var(--line); border-radius:var(--r-lg); padding:16px 16px 14px; color:var(--ink);
-  box-shadow:var(--shadow-sm); transition:transform .16s, box-shadow .16s, border-color .16s}
-.feat-card:hover{text-decoration:none; transform:translateY(-3px); box-shadow:var(--shadow-md); border-color:#C7DCFC}
-.feat-card .tag{align-self:flex-start; margin-bottom:6px}
-.feat-card strong{font-size:1rem; font-weight:800; letter-spacing:-.03em; line-height:1.35}
-.feat-card .price{font-size:.86rem; color:var(--ink-3); margin-top:2px}
-.feat-card .price b{font-size:1.12rem; color:var(--ink); font-variant-numeric:tabular-nums; letter-spacing:-.02em}
-.feat-card small{color:var(--muted); font-size:.76rem; margin-top:2px}
+.feat-card{padding:20px 18px 18px}
+.feat-card .card-fig img{width:min(112px,64%)}
+.feat-card .card-foot strong{font-size:.98rem; font-weight:800; letter-spacing:-.03em; line-height:1.35}
+.feat-card .price{font-size:.82rem; color:var(--ink-3); margin-top:8px}
+.feat-card .price b{font-size:1.1rem; color:var(--ink); font-variant-numeric:tabular-nums; letter-spacing:-.02em}
+.feat-card small{color:var(--muted); font-size:.74rem; margin-top:2px}
+.feat-card .range{margin:10px 0 4px}
 
 /* ---------- 병원 규모 pill ---------- */
 .type-row{display:flex; flex-wrap:wrap; gap:8px}
+.type-row.center{justify-content:center}
 .type-pill{display:inline-flex; align-items:center; gap:8px; padding:10px 15px; border-radius:14px; background:var(--surface); border:1px solid var(--line);
   color:var(--ink); box-shadow:var(--shadow-sm); transition:.14s; white-space:nowrap}
 .type-pill:hover{text-decoration:none; border-color:var(--brand); background:var(--brand-weak); transform:translateY(-2px)}
@@ -257,6 +269,7 @@ a.tag:hover{background:var(--brand-weak-2); text-decoration:none}
 
 /* ---------- 분류 칩 ---------- */
 .cat-cloud{display:flex; flex-wrap:wrap; gap:8px}
+.cat-cloud.center{justify-content:center}
 .cat-chip{display:inline-flex; align-items:center; gap:6px; padding:9px 14px; background:var(--surface); border:1px solid var(--line); border-radius:999px; font-size:.88rem; color:var(--ink); font-weight:600; white-space:nowrap}
 .cat-chip:hover{border-color:var(--brand); background:var(--brand-weak); color:var(--brand-700); text-decoration:none}
 .cat-chip span{color:var(--muted); font-size:.78rem; font-variant-numeric:tabular-nums}
@@ -272,10 +285,21 @@ a.tag:hover{background:var(--brand-weak-2); text-decoration:none}
 .trust a:hover{text-decoration:underline}
 
 /* ---------- 서브페이지 헤드 ---------- */
-.page-head{margin:14px 0 8px}
+.page-head{margin:14px 0 8px; text-align:center}
 .page-head h1{font-size:clamp(1.7rem,3.4vw,2.5rem); font-weight:800; letter-spacing:-.045em; line-height:1.15; margin:8px 0 10px}
 .h1-sub{display:block; font-size:.9rem; font-weight:600; color:var(--muted); margin-top:8px; letter-spacing:-.01em}
-.page-head .lead{font-size:1rem; max-width:860px}
+.page-head .lead{font-size:1rem; max-width:860px; margin:0 auto 14px}
+.page-head .vactions{justify-content:center}
+
+/* ---------- 상세 페이지 상단 (레퍼런스 카드 스타일) ---------- */
+.item-hero{display:flex; flex-direction:column; align-items:center; background:#fff; border:1px solid var(--line); border-radius:28px;
+  padding:30px 26px 26px; margin:14px 0 8px; box-shadow:var(--shadow-sm)}
+.item-hero .item-fig{display:grid; place-items:center; margin-bottom:2px}
+.item-hero .item-fig img{display:block; width:150px; height:150px; object-fit:contain; mix-blend-mode:multiply}
+.item-hero h1{margin:2px 0 6px}
+.item-meta{font-size:.84rem; color:var(--muted); margin:0 0 12px; font-weight:600}
+.item-meta a{color:var(--brand-700); font-weight:800}
+.item-hero .lead{margin:0 auto 16px}
 
 /* ---------- KPI 카드 ---------- */
 .kpis{display:grid; grid-template-columns:1.25fr 1fr 1fr; gap:14px; margin:20px 0 8px}
@@ -423,6 +447,9 @@ a.tag:hover{background:var(--brand-weak-2); text-decoration:none}
 }
 @media (max-width:760px){
   .wrap{padding:0 14px}
+  .item-hero{padding:22px 16px 20px; border-radius:22px}
+  .item-hero .item-fig img{width:112px; height:112px}
+  .card-fig img{width:min(120px,70%)}
   .hdr-in{flex-wrap:wrap; gap:8px; padding-top:10px}
   .brand-txt small{display:none}
   .nav{order:3; margin-left:0; width:100%; overflow-x:auto; padding-bottom:2px}
