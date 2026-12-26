@@ -384,6 +384,7 @@
     var elCmpAmount = document.getElementById("cmpAmount");
     var elCmpBtn = document.getElementById("cmpBtn");
     var elCmpResult = document.getElementById("cmpResult");
+    var chips = rootEl.querySelectorAll(".calc-chip");
 
     var DATA = null;
     var basket = [];
@@ -396,6 +397,48 @@
     }).catch(function () {
       elResult.innerHTML = "<p class='muted'>데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.</p>";
     });
+
+    function scrollResultIntoView() {
+      if (!elResult) return;
+      try {
+        var hdr = document.querySelector(".hdr");
+        var off = (hdr ? hdr.offsetHeight : 64) + 12;
+        var top = elResult.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop || 0) - off;
+        window.scrollTo({ top: top > 0 ? top : 0, behavior: "smooth" });
+      } catch (e) {}
+    }
+
+    function markChips(code) {
+      for (var i = 0; i < chips.length; i++) {
+        var on = chips[i].getAttribute("data-code") === code;
+        chips[i].className = on ? "calc-chip on" : "calc-chip";
+        chips[i].setAttribute("aria-pressed", on ? "true" : "false");
+      }
+    }
+
+    function pickChip(code, entity) {
+      if (!DATA || !code) return;
+      var idx = -1;
+      for (var i = 0; i < DATA.items.length; i++) {
+        if (DATA.items[i].c === code) { idx = i; break; }
+      }
+      if (idx < 0) return;
+      var it = DATA.items[idx];
+      // 검색 필터로 드롭다운에서 빠져 있으면 필터를 비우고 다시 채운다
+      if (elItem.querySelector('option[value="' + idx + '"]') === null) {
+        if (elSearch) elSearch.value = "";
+        populateItems("");
+      }
+      elItem.value = String(idx);
+      elScope.value = "types";
+      populateTargets();
+      var want = entity ? DATA.types.indexOf(entity) : -1;
+      if (want < 0 || !it.t[want]) want = defaultTypeIdx(DATA, it);
+      elTarget.value = String(want);
+      markChips(code);
+      render();
+      scrollResultIntoView();
+    }
 
     function populateItems(term) {
       var t = (term || "").trim().toLowerCase();
@@ -458,7 +501,8 @@
     function render() {
       var cur = current();
       if (!cur) return;
-      var head = "<p><strong>" + esc(cur.item.f) + "</strong> — " +
+      markChips(cur.item.c);
+      var head = "<p class='calc-headline'><strong>" + esc(cur.item.f) + "</strong> — " +
         (cur.scope === "types" ? "병원 규모별(전국)" : "지역별(시·도)") + " 통계, 선택: <strong>" + esc(cur.label) + "</strong></p>";
       var rows = "";
       for (var i = 0; i < cur.list.length; i++) {
@@ -516,6 +560,12 @@
     elItem.addEventListener("change", render);
     elScope.addEventListener("change", function () { populateTargets(); render(); });
     elTarget.addEventListener("change", render);
+
+    for (var ci = 0; ci < chips.length; ci++) {
+      chips[ci].addEventListener("click", function () {
+        pickChip(this.getAttribute("data-code"), this.getAttribute("data-entity"));
+      });
+    }
 
     elAdd.addEventListener("click", function () {
       var cur = current();

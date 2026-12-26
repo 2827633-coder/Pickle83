@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light only">
 <title>비급여 진료비 비교 계산기 — 항목·지역·병원 규모별 예상 비용 | 비급여 진료비 지도</title>
 <meta name="description" content="2026년 심평원 비급여 진료비용 통계로 항목·지역·병원 규모별 최저·최고·평균·중간금액을 확인하고 여러 항목 합계, 내가 낸 진료비가 어느 수준인지 계산합니다.">
 <link rel="canonical" href="https://2827633-coder.github.io/Pickle83/calculator.html">
@@ -15,7 +17,7 @@
 <meta property="og:url" content="https://2827633-coder.github.io/Pickle83/calculator.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261226v4">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563EB'/%3E%3Ctext x='32' y='44' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3E%E2%82%A9%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://2827633-coder.github.io/Pickle83/"}, {"@type": "ListItem", "position": 2, "name": "비급여 진료비 계산기"}]}, {"@type": "WebApplication", "name": "비급여 진료비 비교 계산기", "url": "https://2827633-coder.github.io/Pickle83/calculator.html", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "inLanguage": "ko-KR", "description": "항목·지역·병원 규모를 고르면 2026년 공개 통계의 최저·최고·평균·중간금액을 보여주고, 여러 항목 합계와 내가 낸 진료비 비교를 계산합니다."}]}</script></head>
 <body class="">
@@ -41,69 +43,110 @@
 <main id="main" class="wrap">
   <nav class="crumbs" aria-label="현재 위치">
 <a href="https://2827633-coder.github.io/Pickle83/">홈</a> <span class="sep">›</span> <span aria-current="page">비급여 진료비 계산기</span>  </nav>
-<header class="page-head">
-  <h1>비급여 진료비 비교 계산기 <span class="h1-sub">2026년 심평원 공개 통계</span></h1>
-  <p class="lead">항목을 고르고 <strong>병원 규모별(전국)</strong> 또는 <strong>지역별(시·도)</strong> 통계를 보면
-    최저·최고·평균·중간금액과 각 구분별 비교가 나옵니다. 여러 항목을 담아 합계 범위를 계산하고,
-    내가 실제로 낸 금액이 공개 통계의 어느 위치인지도 바로 볼 수 있습니다.</p>
+<header class="page-head calc-head">
+  <h1>비급여 진료비 비교 계산기</h1>
+  <p class="lead">항목만 고르면 적정가·합계를 바로 계산해요.</p>
 </header>
 
-<section class="block calc" id="calc">
-  <div class="calc-form">
-    <div class="field">
-      <label for="calcSearch">항목 검색</label>
-      <input id="calcSearch" type="search" placeholder="예: 도수치료, MRI, 대상포진" autocomplete="off">
-    </div>
-    <div class="field">
-      <label for="calcItem">비급여 항목</label>
-      <select id="calcItem"></select>
-    </div>
-    <div class="field">
-      <label for="calcScope">비교 기준</label>
-      <select id="calcScope">
-        <option value="types">병원 규모별 (전국)</option>
-        <option value="regions">지역별 (시·도)</option>
-      </select>
-    </div>
-    <div class="field">
-      <label for="calcTarget">기준 선택</label>
-      <select id="calcTarget"></select>
+<section class="calc" id="calc">
+  <div class="calc-card calc-picks">
+    <div class="calc-chips" role="group" aria-label="자주 찾는 시술 바로 계산">
+      <button type="button" class="calc-chip" data-code="MX1220000" data-entity="의원" aria-pressed="false">
+        <span class="calc-chip-fig"><img src="assets/icons/manual-therapy.webp" alt="" width="80" height="80" loading="lazy"></span>
+        <span class="calc-chip-label">도수치료</span>
+      </button>
+      <button type="button" class="calc-chip" data-code="ABZ010001" data-entity="의원" aria-pressed="false">
+        <span class="calc-chip-fig"><img src="assets/icons/hospital-room.webp" alt="" width="80" height="80" loading="lazy"></span>
+        <span class="calc-chip-label">상급병실 1인실</span>
+      </button>
+      <button type="button" class="calc-chip" data-code="HE1350001" data-entity="의원" aria-pressed="false">
+        <span class="calc-chip-fig"><img src="assets/icons/mri.webp" alt="" width="80" height="80" loading="lazy"></span>
+        <span class="calc-chip-label">MRI</span>
+      </button>
+      <button type="button" class="calc-chip" data-code="UB0010012" data-entity="치과의원" aria-pressed="false">
+        <span class="calc-chip-fig"><img src="assets/icons/dental.webp" alt="" width="80" height="80" loading="lazy"></span>
+        <span class="calc-chip-label">임플란트</span>
+      </button>
+      <button type="button" class="calc-chip" data-code="407100000" data-entity="한의원" aria-pressed="false">
+        <span class="calc-chip-fig"><img src="assets/icons/chuna-km.webp" alt="" width="80" height="80" loading="lazy"></span>
+        <span class="calc-chip-label">추나요법</span>
+      </button>
+      <button type="button" class="calc-chip" data-code="SZ0840000" data-entity="의원" aria-pressed="false">
+        <span class="calc-chip-fig"><img src="assets/icons/shockwave.webp" alt="" width="80" height="80" loading="lazy"></span>
+        <span class="calc-chip-label">체외충격파</span>
+      </button>
+      <button type="button" class="calc-chip" data-code="2Z9610001" data-entity="의원" aria-pressed="false">
+        <span class="calc-chip-fig"><img src="assets/icons/lasik.webp" alt="" width="80" height="80" loading="lazy"></span>
+        <span class="calc-chip-label">라식</span>
+      </button>
+      <button type="button" class="calc-chip" data-code="3Z5200303" data-entity="의원" aria-pressed="false">
+        <span class="calc-chip-fig"><img src="assets/icons/vaccine.webp" alt="" width="80" height="80" loading="lazy"></span>
+        <span class="calc-chip-label">대상포진</span>
+      </button>
     </div>
   </div>
 
-  <div id="calcResult" class="calc-result" aria-live="polite">
+  <div class="calc-card calc-form-card">
+    <div class="calc-form">
+      <div class="field">
+        <label for="calcSearch">항목 검색</label>
+        <input id="calcSearch" type="search" placeholder="예: 도수치료, MRI, 대상포진" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="calcItem">비급여 항목</label>
+        <select id="calcItem"></select>
+      </div>
+      <div class="field">
+        <label for="calcScope">비교 기준</label>
+        <select id="calcScope">
+          <option value="types">병원 규모별 (전국)</option>
+          <option value="regions">지역별 (시·도)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="calcTarget">기준 선택</label>
+        <select id="calcTarget"></select>
+      </div>
+    </div>
+    <div class="calc-actions">
+      <button type="button" id="calcAdd" class="btn">이 항목 담기</button>
+      <button type="button" id="calcReset" class="btn ghost">담은 항목 비우기</button>
+    </div>
+  </div>
+
+  <div id="calcResult" class="calc-card calc-result" aria-live="polite">
     <p class="muted">항목을 선택하면 결과가 표시됩니다.</p>
   </div>
-  <div class="calc-actions">
-    <button type="button" id="calcAdd" class="btn">이 항목 담기</button>
-    <button type="button" id="calcReset" class="btn ghost">담은 항목 비우기</button>
-  </div>
 
-  <h2>담은 항목 합계</h2>
-  <div class="table-wrap">
-    <table class="data-table" id="basketTable">
-      <thead>
-        <tr><th scope="col">항목</th><th scope="col">기준</th><th scope="col">구분</th><th scope="col" class="num">최저</th><th scope="col" class="num">최고</th><th scope="col" class="num">평균</th><th scope="col" class="num">중간</th><th scope="col"></th></tr>
-      </thead>
-      <tbody id="basketBody"><tr><td colspan="8" class="muted">아직 담은 항목이 없습니다.</td></tr></tbody>
-    </table>
-  </div>
-  <div id="basketTotals" class="calc-result"></div>
+  <section class="calc-card calc-basket">
+    <h2>담은 항목 합계</h2>
+    <div class="table-wrap">
+      <table class="data-table" id="basketTable">
+        <thead>
+          <tr><th scope="col">항목</th><th scope="col">기준</th><th scope="col">구분</th><th scope="col" class="num">최저</th><th scope="col" class="num">최고</th><th scope="col" class="num">평균</th><th scope="col" class="num">중간</th><th scope="col"></th></tr>
+        </thead>
+        <tbody id="basketBody"><tr><td colspan="8" class="muted">아직 담은 항목이 없습니다.</td></tr></tbody>
+      </table>
+    </div>
+    <div id="basketTotals" class="calc-totals"></div>
+  </section>
 
-  <h2>내가 낸 진료비 비교</h2>
-  <div class="calc-form">
-    <div class="field">
-      <label for="cmpAmount">실제로 낸 금액(원)</label>
-      <input id="cmpAmount" type="number" min="0" step="100" inputmode="numeric" placeholder="예: 150000">
+  <section class="calc-card calc-mine">
+    <h2>내가 낸 진료비 비교</h2>
+    <div class="calc-form calc-form-mine">
+      <div class="field">
+        <label for="cmpAmount">실제로 낸 금액(원)</label>
+        <input id="cmpAmount" type="number" min="0" step="100" inputmode="numeric" placeholder="예: 150000">
+      </div>
+      <div class="field calc-form-btn">
+        <button type="button" id="cmpBtn" class="btn">위에서 고른 선택과 비교하기</button>
+      </div>
     </div>
-    <div class="field" style="justify-content:flex-end">
-      <button type="button" id="cmpBtn" class="btn">위에서 고른 선택과 비교하기</button>
-    </div>
-  </div>
-  <div id="cmpResult" class="calc-result" aria-live="polite"></div>
+    <div id="cmpResult" class="cmp-result" aria-live="polite"></div>
+  </section>
 </section>
 
-<section class="block note">
+<section class="block note calc-note">
   <h2>계산기 사용 전에</h2>
   <ul class="plain">
     <li>계산 결과는 2026년 심평원 공개 통계의 <strong>중간금액·평균금액·최저~최고 범위</strong>를 기준으로 한 <strong>참고용 추정</strong>입니다.</li>
@@ -131,6 +174,6 @@
   </div>
 </footer>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="assets/app.js" defer></script>
+<script src="assets/app.js?v=20261226v4" defer></script>
 </body>
 </html>
